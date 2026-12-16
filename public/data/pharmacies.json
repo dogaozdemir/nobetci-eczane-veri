@@ -82,11 +82,11 @@
     ],
     "karai̇sali": [
       {
-        "name": "ÇAKIT ECZANESİ",
+        "name": "YENİ KARAİSALI ECZANESİ",
         "dist": "KARAİSALI",
-        "address": "Çarşı Merkez Zopcuk Market karşısı Karaisalı / Adana",
-        "phone": "0(322)551-38-63",
-        "loc": "37.257277,35.058055"
+        "address": "Karapınar Mahallesi, Atatürk Caddesi, No:4/A Karaisalı / Adana",
+        "phone": "0(322)551-20-78",
+        "loc": "37.257391,35.058476"
       }
     ],
     "karataş": [
@@ -134,18 +134,18 @@
     ],
     "sariçam": [
       {
-        "name": "SARIÇAM ECZANESİ",
+        "name": "GÜL ECZANESİ",
         "dist": "SARIÇAM",
-        "address": "Osmangazi Mahallesi, 2029 Sokak No:14/A-B Sarıçam / Adana",
-        "phone": "0(322)503-78-46",
-        "loc": "37.068833,35.405679"
+        "address": "Gültepe Mahallesi, M. Fevzi Çakmak Caddesi, No:43 Sarıçam / Adana",
+        "phone": "0(322)341-21-91",
+        "loc": "37.034016,35.402758"
       },
       {
-        "name": "EDA ECZANESİ",
+        "name": "KİRAZ ECZANESİ",
         "dist": "SARIÇAM",
-        "address": "Yıldırım Beyazıt Mahallesi, 503.Sokak No:10/A Sarıçam / Adana",
-        "phone": "0(536)823-46-43",
-        "loc": "37.026044,35.401521"
+        "address": "Yavuz Sultan Selim Mahallesi, Kozan Caddesi No:247/AD Saimbeyli / Adana",
+        "phone": "0(322)761-23-23",
+        "loc": "37.03718,35.4202"
       }
     ],
     "seyhan": [
@@ -240,32 +240,32 @@
     ],
     "yüreği̇r": [
       {
-        "name": "VOLKAN ECZANESİ",
+        "name": "CEBESOY ECZANESİ",
         "dist": "YÜREĞİR",
-        "address": "Akıncılar Mahallesi, 3967 Sokak, No:4/A Yüreğir / Adana",
-        "phone": "0(322)324-63-61",
-        "loc": "36.995333,35.354237"
+        "address": "PTT Evleri Yol Kavşağı Isa Alataş Tıp Merkezi yanı Yüreğir / Adana",
+        "phone": "0(322)328-75-75",
+        "loc": "37.011145,35.376322"
       },
       {
-        "name": "REFİKA TURHAN ECZANESİ",
+        "name": "CEVHER ECZANESİ",
         "dist": "YÜREĞİR",
-        "address": "Cumhuriyet Mah. Karataş Blv.no:93/A Yüreğir/Adana",
-        "phone": "0(540)997-01-23",
-        "loc": "36.981901,35.338445"
+        "address": "Yüreğir Başkent Hastanesi Acil Sokağı Ceren Kafe yanı Hastane Güney Kapısı karşısı",
+        "phone": "0(322)328-51-41",
+        "loc": "37.004559,35.362136"
       },
       {
-        "name": "ADALET ECZANESİ",
+        "name": "AYDINOĞLU ECZANESİ",
         "dist": "YÜREĞİR",
-        "address": "Kışla Mahallesi, 4470. Sokak No:311 Yüreğir / Adana",
-        "phone": "0 (537) 915-34-03",
-        "loc": "37.019875,35.339537"
+        "address": "Levent Mahallesi, 1705.Sokak No:32/A Yüreğir / Adana",
+        "phone": "0(531)786-70-05",
+        "loc": "36.97352,35.37892"
       },
       {
-        "name": "GÜNGÖR ECZANESİ",
+        "name": "GİZER ECZANESİ",
         "dist": "YÜREĞİR",
-        "address": "Selahattin Eyyübi Mahallesi, Şehit Jandarma Er Mustafa Göksal Caddesi No:132/3 Yüreğir / Adana",
-        "phone": "0(322)550-07-38",
-        "loc": "37.011663,35.368873"
+        "address": "Yamaçlı Mahallesi, 1000 Sokak Abdulaziz Coşkuntuncel Yamaçlı Aile Sağlığı Merkezi yanı Yüreğir / Adana",
+        "phone": "0(322)311-31-74",
+        "loc": "36.975581,35.346015"
       }
     ]
   },
@@ -328,7 +328,15 @@
     "tut": []
   },
   "afyonkarahisar": {
-    "başmakçi": [],
+    "başmakçi": [
+      {
+        "name": "GÖNÜLLÜ ECZANESİ",
+        "dist": "BAŞMAKÇI",
+        "address": "Fatih Mahallesi, İsmet Atilla Caddesi No:15/B Başmakçı / Afyonkarahisar",
+        "phone": "0(272)411-32-62",
+        "loc": "37.897039,30.010528"
+      }
+    ],
     "bayat": [],
     "bolvadi̇n": [
       {
@@ -446,11 +454,11 @@
   "ağrı": {
     "di̇yadi̇n": [
       {
-        "name": "ŞİFA ECZANESİ",
+        "name": "CEREN ECZANESİ",
         "dist": "DİYADİN",
-        "address": "Murat Mahallesi, Kaymakam Özgür Azer Kurak Caddesi No:63/A Diyadin / Ağrı",
-        "phone": "0(505)597-63-42",
-        "loc": "39.54644,43.66698"
+        "address": "Murat Mahallesi, Şehit Kaymakam Muhammed Fatih Safitürk Caddesi No:13H Diyadin / Ağrı",
+        "phone": "0(530)115-54-04",
+        "loc": "39.540709,43.670994"
       }
     ],
     "doğubayazit": [],
@@ -502,7 +510,15 @@
     ]
   },
   "amasya": {
-    "göynücek": [],
+    "göynücek": [
+      {
+        "name": "KILIÇ ECZANESİ",
+        "dist": "GÖYNÜCEK",
+        "address": "Yeni Mahalle Yozgat Caddesi No:166 Göynücek / Amasya",
+        "phone": "0(358)615-26-01",
+        "loc": "40.39668504,35.52464592"
+      }
+    ],
     "gümüşhaciköy": [
       {
         "name": "HAYAT ECZANESİ",
@@ -512,15 +528,7 @@
         "loc": "40.87364301,35.21611692"
       }
     ],
-    "hamamözü": [
-      {
-        "name": "ÖMÜR ECZANESİ",
-        "dist": "HAMAMÖZÜ",
-        "address": "Arkutbey Mahallesi, Çorum Caddesi, No:19 Hamamözü / Amasya",
-        "phone": "0(358)787-62-02",
-        "loc": "40.78159398,35.02208016"
-      }
-    ],
+    "hamamözü": [],
     "merkez": [],
     "merzi̇fon": [
       {
@@ -569,7 +577,15 @@
         "loc": "39.965133,32.889094"
       }
     ],
-    "ayaş": [],
+    "ayaş": [
+      {
+        "name": "GÖKÇE ECZANESİ",
+        "dist": "AYAŞ",
+        "address": "Camiatik Mahallesi, Hekim Şaban Şifai Caddesi, No:3 Ayaş / Ankara",
+        "phone": "0(312)712-11-59",
+        "loc": "40.01532399,32.33232288"
+      }
+    ],
     "bala": [
       {
         "name": "YENİ BALA ECZANESİ",
@@ -588,7 +604,15 @@
         "loc": "40.167234,31.92139188"
       }
     ],
-    "çamlidere": [],
+    "çamlidere": [
+      {
+        "name": "NUR ECZANESİ",
+        "dist": "ÇAMLIDERE",
+        "address": "Yayalar Mahallesi, Cumhuriyet Caddesi No:57/c, Çamlıdere / Ankara",
+        "phone": "0 (312) 753-10-17",
+        "loc": "40.49063901,32.47485804"
+      }
+    ],
     "çankaya": [
       {
         "name": "AYDİN ECZANESİ",
@@ -805,15 +829,7 @@
         "loc": "40.189824,31.34236"
       }
     ],
-    "polatli": [
-      {
-        "name": "CANATAN ECZANESİ",
-        "dist": "POLATLI",
-        "address": "Cumhuriyet Mahallesi, Atatürk Caddesi, No:61/F Polatlı / Ankara",
-        "phone": "0(312)623-22-92",
-        "loc": "39.58365204,32.13991116"
-      }
-    ],
+    "polatli": [],
     "pursaklar": [
       {
         "name": "SIHHAT ECZANESİ",
@@ -832,39 +848,39 @@
     ],
     "si̇ncan": [
       {
-        "name": "ALTUNTAŞ ECZANESİ",
+        "name": "SARAY LOTUS ECZANESİ",
         "dist": "SİNCAN",
-        "address": "Fevzi Çakmak Mahallesi, Kazım Karabekir Caddesi No:14/A Yenikent / Sincan / Ankara",
-        "phone": "0(312)277-15-55",
-        "loc": "40.013018,32.517068"
+        "address": "Saraycık Mahallesi, Saraycık Küme Ev Caddesi Sincan / Ankara",
+        "phone": "0(530)305-14-41",
+        "loc": "39.916714,32.592629"
       },
       {
-        "name": "TEMELLİ PINAR ECZANESİ",
+        "name": "ALTINTAŞ ECZANESİ",
         "dist": "SİNCAN",
-        "address": "İstiklal Mahallesi, Hürriyet Caddesi No:30/A Temelli / Sincan / Ankara",
-        "phone": "0 (312) 645-17-40",
-        "loc": "39.7276697473316,32.356269896663"
+        "address": "Cumhuriyet Mahallesi, Hürriyet Caddesi No:18/18 Temelli / Sincan / Ankara",
+        "phone": "0 (312) 623-13-54",
+        "loc": "39.7269335101157,32.3546673440657"
       },
       {
-        "name": "KAF ECZANESİ",
+        "name": "YENİ YAŞAM ECZANESİ",
         "dist": "SİNCAN",
-        "address": "Fatih Mahallesi, Kültür Caddesi No:10AC/14 Sincan / Ankara",
-        "phone": "0(312)503-00-27",
-        "loc": "39.984859,32.586137"
+        "address": "Mustafa Kemal Mahallesi, İstiklal Caddesi No:6/21 Yenikent / Sincan / Ankara",
+        "phone": "0 (312) 277-00-34",
+        "loc": "40.004717,32.523243"
       },
       {
-        "name": "TANRIVERDİ ECZANESİ",
+        "name": "ELMAAĞAÇ ECZANESİ",
         "dist": "SİNCAN",
-        "address": "İstasyon Mahallesi, Ayaş Caddesi, No:50/A Sincan / Ankara",
-        "phone": "0(312)275-06-60",
-        "loc": "39.9705952,32.5803743"
+        "address": "Akşemsettin Mahallesi, Papatya Sokak, No:15 Sincan/ Ankara",
+        "phone": "0(312)269-21-51",
+        "loc": "39.96901996,32.58910503"
       },
       {
-        "name": "LAGOM ECZANESİ",
+        "name": "TUĞRA ECZANESİ",
         "dist": "SİNCAN",
-        "address": "Saraycık Mahallesi, Uluç Ali Paşa Bulvarı No:59/C Sincan / Ankara",
-        "phone": "0(312)363-53-66",
-        "loc": "39.934789,32.585201"
+        "address": "Gökçek Mahallesi, Yağmur Sokak, MKE Blokları No:2/L Blok 2-B Fatih / Sincan / Ankara",
+        "phone": "0(312)273-50-50",
+        "loc": "39.9833551080513,32.5701928745816"
       }
     ],
     "şerefli̇koçhi̇sar": [
@@ -910,11 +926,11 @@
   "antalya": {
     "akseki̇": [
       {
-        "name": "MURTİÇİ ECZANESİ",
+        "name": "MERKEZ ECZANESİ",
         "dist": "AKSEKİ",
-        "address": "Hacı İlyas Mahallesi, Atatürk Caddesi, Bağkur Evleri I-Blok No:58/A Akseki / Antalya",
-        "phone": "0(242)678-13-00",
-        "loc": "37.04251401,31.78643904"
+        "address": "Ömer Durak Caddesi, No:42/7 Akseki / Antalya",
+        "phone": "0(242)678-11-84",
+        "loc": "37.04676903,31.78920204"
       }
     ],
     "aksu": [
@@ -985,34 +1001,34 @@
     ],
     "fi̇ni̇ke": [
       {
-        "name": "DEMET ECZANESİ",
+        "name": "EMRE ECZANESİ",
         "dist": "FİNİKE",
-        "address": "Yeni Mahallesi, 520 Sokak, Kardelen Apt, No:1/C Finike / Antalya",
-        "phone": "0(242)855-36-06",
-        "loc": "36.30531897,30.143619"
+        "address": "Hasyurt Mahallesi, Sahil Caddesi, No:3/C Finike / Antalya",
+        "phone": "0(242)865-69-76",
+        "loc": "36.337898,30.214683"
       },
       {
-        "name": "AVCI ECZANESİ",
+        "name": "ASLI ECZANESİ",
         "dist": "FİNİKE",
-        "address": "Hasyurt Mahallesi, Atatürk Caddesi, No:1 Finike",
-        "phone": "0(553)018-46-88",
-        "loc": "36.33802497,30.21427296"
+        "address": "Kum Mahallesi, Mavi Sokak No:3/4 Finike / Antalya",
+        "phone": "0(242)855-21-50",
+        "loc": "36.30348396,30.14822412"
       },
       {
-        "name": "FİDAN ECZANESİ",
+        "name": "ÇOBAN NEFES ECZANESİ",
         "dist": "FİNİKE",
-        "address": "Demircilik Mahallesi, İnönü Caddesi, 11/1 Turunçova Finike / Antalya",
-        "phone": "0(242)852-51-57",
-        "loc": "36.35178498,30.132801"
+        "address": "Yeşilyurt Mahallesi, Atatürk(Yeni) Caddesi No:6/1-2 Finike / Antalya",
+        "phone": "0 (242) 852-28-52",
+        "loc": "36.348554,30.12888"
       }
     ],
     "gazi̇paşa": [
       {
-        "name": "DENİZ YOLU ECZANESİ",
+        "name": "GAZİPAŞA ECZANESİ",
         "dist": "GAZİPAŞA",
-        "address": "Pazarcı Mahallesi, Uğur Mumcu Caddesi No:224/1 Gazipaşa / Antalya",
-        "phone": "0 (242) 504-73-44",
-        "loc": "36.2653817408154,32.290357464419"
+        "address": "Cumhuriyet Mahallesi, İpek 2 Sokak 14/A No:2 Gazipaşa / Antalya",
+        "phone": "0 (242) 572-71-71",
+        "loc": "36.273024,32.303947"
       }
     ],
     "gündoğmuş": [],
@@ -1047,6 +1063,13 @@
         "address": "Liman Caddesi Ortaları No:24 Kemer / Antalya",
         "phone": "0(242)814-56-25",
         "loc": "36.599758,30.564725"
+      },
+      {
+        "name": "GALENOS ECZANESİ",
+        "dist": "KEMER",
+        "address": "Kiriş Mahallesi, Sahil Caddesi No:28/Z-9 Kemer / Antalya",
+        "phone": "0(242)748-81-00",
+        "loc": "36.57235,30.57842"
       }
     ],
     "kepez": [
@@ -1120,7 +1143,22 @@
         "loc": "36.36634896,30.28769892"
       }
     ],
-    "manavgat": [],
+    "manavgat": [
+      {
+        "name": "AYÇA ECZANESİ",
+        "dist": "MANAVGAT",
+        "address": "Milli Egemenlik Mahallesi, Hastane Caddesi No:71/Z1 Manavgat / Antalya",
+        "phone": "0(242)746-06-70",
+        "loc": "36.7929965,31.4401862"
+      },
+      {
+        "name": "ŞİFA ECZANESİ",
+        "dist": "MANAVGAT",
+        "address": "Aşağı Hisar Mahallesi, Gülveren Caddesi No:37/A Manavgat / Antalya",
+        "phone": "0 (242) 753-54-12",
+        "loc": "36.780822,31.443941"
+      }
+    ],
     "muratpaşa": [
       {
         "name": "İLKNUR ECZANESİ",
@@ -1170,16 +1208,17 @@
         "address": "Çağlayan Mahallesi, Barınaklar Caddesi, 2030.Sokak No:3/A Muratpaşa / Antalya",
         "phone": "0(553)600-26-05",
         "loc": "36.85226,30.77051"
-      },
-      {
-        "name": "TUNAHAN ECZANESİ",
-        "dist": "MURATPAŞA",
-        "address": "Meltem Mahallesi, Eğitim Araştırma Hastanesi Meltem Kavsagı Elektrık Trafosu yanı Muratpaşa / Antalya",
-        "phone": "0(242)237-10-18",
-        "loc": "36.8932588627313,30.6749926673007"
       }
     ],
-    "seri̇k": []
+    "seri̇k": [
+      {
+        "name": "TUNA ECZANESİ",
+        "dist": "SERİK",
+        "address": "Belek Mahallesi, Turizm Caddesi, 19.Sokak No:1/B Serik / Antalya",
+        "phone": "0(242)715-10-01",
+        "loc": "36.8641899540022,31.0531070857787"
+      }
+    ]
   },
   "artvin": {
     "ardanuç": [
@@ -1193,11 +1232,11 @@
     ],
     "arhavi̇": [
       {
-        "name": "UMUT ECZANESİ",
+        "name": "YENİ BAYRAKTAR ECZANESİ",
         "dist": "ARHAVİ",
-        "address": "Boğaziçi Mahallesi, Sahil Caddesi, Arhavi / Artvin",
-        "phone": "0(466)312-72-55",
-        "loc": "41.350676,41.300732"
+        "address": "Atatürk Bulvarı Yıldız Sitesı No:89/1 Arhavi / Artvin",
+        "phone": "0(466)312-75-85",
+        "loc": "41.350856,41.301377"
       }
     ],
     "borçka": [
@@ -1741,11 +1780,11 @@
   "bilecik": {
     "bozüyük": [
       {
-        "name": "DİLAN ECZANESİ",
+        "name": "GÜL ECZANESİ",
         "dist": "BOZÜYÜK",
-        "address": "Kasımpaşa Mahallesi, Dr.İsmail Bey Caddesi, No:18/B Bozüyük / Bilecik",
-        "phone": "0(228)315-22-82",
-        "loc": "39.903075,30.068263"
+        "address": "Yeni Mahallesi, Dr.İsmail Bey Caddesi, No:21/B Bozüyük / Bilecik",
+        "phone": "0(228)315-44-36",
+        "loc": "39.90500901,30.03818904"
       }
     ],
     "gölpazari": [
@@ -1770,11 +1809,11 @@
     ],
     "pazaryeri̇": [
       {
-        "name": "HAYAT ECZANESİ",
+        "name": "ÇİĞDEM ECZANESİ",
         "dist": "PAZARYERİ",
-        "address": "İstasyon Caddesi, No:11 Pazaryeri / Bilecik",
-        "phone": "0(228)381-20-44",
-        "loc": "39.99558204,29.90450988"
+        "address": "Dereboğaz Mahallesi, Çarşı Meydanı No:8 Pazaryeri / Bilecik",
+        "phone": "0(228)381-21-39",
+        "loc": "39.995235,29.90282796"
       }
     ],
     "söğüt": [
@@ -1825,20 +1864,20 @@
   "bitlis": {
     "adi̇lcevaz": [
       {
-        "name": "MAVİ ECZANESİ",
+        "name": "BULVAR ECZANESİ",
         "dist": "ADİLCEVAZ",
-        "address": "Atatürk Mahallesi, Karaveli Caddesi No:27/2 Adilcevaz / Bitlis",
-        "phone": "0 (434) 311-40-78",
-        "loc": "38.800882,42.763359"
+        "address": "Çayır Mahallesi, Cumhuriyet Caddesi No:276/E Adilcevaz / Bitlis",
+        "phone": "0 (533) 468-42-10",
+        "loc": "38.804845,42.736646"
       }
     ],
     "ahlat": [
       {
-        "name": "YILDIZ ECZANESİ",
+        "name": "DERMAN ECZANESİ",
         "dist": "AHLAT",
-        "address": "Selçuklu Mahallesi, Cumhuriyet Caddesi, Prof.Dr.Haluk Dursun Sokak No:3/8 Ahlat / Bitlis",
-        "phone": "0(434)502-66-57",
-        "loc": "38.749486,42.476424"
+        "address": "Selçuklu Mahallesi, Selçuklu Sokak No:91-95/B Ahlat / Bitlis",
+        "phone": "0 (434) 412-50-40",
+        "loc": "38.750486,42.477038"
       }
     ],
     "güroymak": [
@@ -1909,11 +1948,11 @@
     "kibriscik": [],
     "mengen": [
       {
-        "name": "MENGEN ECZANESİ",
+        "name": "EMİR ECZANESİ",
         "dist": "MENGEN",
-        "address": "Atatürk Caddesi, No:32/B Mengen / Bolu",
-        "phone": "0(374)356-12-05",
-        "loc": "40.93896303,32.07544416"
+        "address": "Kültür Mahallesi, Atatürk Caddesi, No:89 Pazarköy Mengen / Bolu",
+        "phone": "0(374)366-66-43",
+        "loc": "40.939405,32.07584"
       }
     ],
     "merkez": [],
@@ -1962,11 +2001,11 @@
     ],
     "karamanli": [
       {
-        "name": "KARAMANLI ECZANESİ",
+        "name": "PAZAR ECZANESİ",
         "dist": "KARAMANLI",
-        "address": "Fatih Mahallesi Burdur Caddesi No:6/A Karamanlı / Burdur",
-        "phone": "0(248)531-22-44",
-        "loc": "37.37002302,29.82135492"
+        "address": "Pazar Mahallesi, Yeşilova Caddesi, No:2 Karamanlı / Burdur",
+        "phone": "0(248)531-27-29",
+        "loc": "37.370263,29.822179"
       }
     ],
     "kemer": [],
@@ -2086,11 +2125,11 @@
     ],
     "kestel": [
       {
-        "name": "ZAFER ECZANESİ",
+        "name": "DOĞAN ECZANESİ",
         "dist": "KESTEL",
-        "address": "Esentepe Mahallesi, Esen Sokak, No:3/20 Kestel / Bursa",
-        "phone": "0(224)372-02-80",
-        "loc": "40.201202,29.225171"
+        "address": "Ahmet Vefik Paşa Mahallesi, Zambak Sokak, No:5/B Kestel / Bursa",
+        "phone": "0(224)372-33-33",
+        "loc": "40.199441,29.213254"
       }
     ],
     "mudanya": [
@@ -2281,18 +2320,18 @@
   "çanakkale": {
     "ayvacik": [
       {
-        "name": "YILMAZ ECZANESİ",
+        "name": "AYVACIK MERKEZ ECZANESİ",
         "dist": "AYVACIK",
-        "address": "Garaj karşısı Ayvacık / Çanakkale",
-        "phone": "0(286)712-25-34",
-        "loc": "39.599949,26.404276"
+        "address": "Edremit Caddesi, No:7/171 Ayvacık / Çanakkale",
+        "phone": "0(286)712-11-00",
+        "loc": "39.60051,26.4056"
       },
       {
-        "name": "HAN ECZANESİ",
+        "name": "KÜÇÜKKUYU NİL ECZANESİ",
         "dist": "AYVACIK",
-        "address": "Sahil Mahallesi, Atatürk Caddesi No:19 Ayvacık / Çanakkale",
-        "phone": "0(286)752-64-20",
-        "loc": "39.547822,26.606064"
+        "address": "Küçükkuyu Beldesi, Sahil Mahallesi, Feneryolu Caddesi No:12 Ayvacık / Çanakkale",
+        "phone": "0(286)752-53-79",
+        "loc": "39.547281,26.606422"
       }
     ],
     "bayrami̇ç": [
@@ -2393,11 +2432,11 @@
     "merkez": [],
     "yeni̇ce": [
       {
-        "name": "DOST ECZANESİ",
+        "name": "BİZİM ECZANE",
         "dist": "YENİCE",
-        "address": "Kurtuluş Mahallesi, Biga Caddesi, No:26/1 Yenice / Çanakkale",
-        "phone": "0(286)474-42-52",
-        "loc": "39.929746,27.256724"
+        "address": "Biga Caddesi, No:5/7 Yenice / Çanakkale",
+        "phone": "0(286)474-38-25",
+        "loc": "39.92958603,27.25697592"
       }
     ]
   },
@@ -2440,11 +2479,11 @@
     ],
     "ilgaz": [
       {
-        "name": "ÖZCAN ECZANESİ",
+        "name": "BESTE ECZANESİ",
         "dist": "ILGAZ",
-        "address": "Yenimah.kocaalı Sokak, No 40 Ilgaz / Çankırı",
-        "phone": "0(376)416-22-24",
-        "loc": "40.921758,33.624245"
+        "address": "Şentepe Mahallesi, Naili Baba Caddesi No:65/A Ilgaz / Çankırı",
+        "phone": "0(376)416-20-10",
+        "loc": "40.92932,33.62267"
       }
     ],
     "kizilirmak": [
@@ -2467,11 +2506,11 @@
     ],
     "kurşunlu": [
       {
-        "name": "ŞİFA ECZANESİ",
+        "name": "KARAAĞAÇ ECZANESİ",
         "dist": "KURŞUNLU",
-        "address": "Cömertler Mahallesi, Hasan Ceylan Caddesi, No:6/A Kurşunlu / Çankırı",
-        "phone": "0(376)465-12-71",
-        "loc": "40.84006698,33.26156388"
+        "address": "Hasan Ceylan Caddesi, No:6/B Kurşunlu / Çankırı",
+        "phone": "0(376)465-10-79",
+        "loc": "40.840002,33.26159592"
       }
     ],
     "merkez": [],
@@ -2542,20 +2581,20 @@
     ],
     "i̇ski̇li̇p": [
       {
-        "name": "DERYA ECZANESİ",
+        "name": "FİKRİ KARTAL ECZANESİ",
         "dist": "İSKİLİP",
-        "address": "Meydan Mahallesi, Akşemseddin Caddesi, No:55/A İskilip / Çorum",
-        "phone": "0(364)511-25-24",
-        "loc": "40.726697,34.468064"
+        "address": "Akşemseddin Caddesi, No:26 İskilip / Çorum",
+        "phone": "0(364)511-18-18",
+        "loc": "40.73248503,34.47259308"
       }
     ],
     "kargi": [
       {
-        "name": "ŞİFA ECZANESİ",
+        "name": "UMUT ECZANESİ",
         "dist": "KARGI",
-        "address": "Orta Mahallesi, Atatürk Caddesi, No:3/C Kargı / Çorum",
-        "phone": "0(364)651-37-89",
-        "loc": "41.13447399,34.48707408"
+        "address": "Orta Mahallesi, PTT Caddesi No:15/A Kargı / Çorum",
+        "phone": "0(364)651-20-21",
+        "loc": "41.134929,34.4865"
       }
     ],
     "laçi̇n": [
@@ -3113,11 +3152,11 @@
     "merkez": [],
     "palu": [
       {
-        "name": "ONUR ECZANESİ",
+        "name": "EYLÜL ECZANESİ",
         "dist": "PALU",
-        "address": "Cumhuriyet Mahallesi, Cumhuriyet Caddesi No:23 Palu / Elazığ",
-        "phone": "0(424)651-23-10",
-        "loc": "38.692697,39.928027"
+        "address": "Numune Mahallesi, 15 Temmuz Diriliş Caddesi No:20/A Palu / Elazığ",
+        "phone": "0(424)651-25-69",
+        "loc": "38.41348,39.55385"
       }
     ],
     "si̇vri̇ce": []
@@ -3134,11 +3173,11 @@
     ],
     "i̇li̇ç": [
       {
-        "name": "FATMA ECZANESİ",
+        "name": "ALTINKENT ECZANESİ",
         "dist": "İLİÇ",
-        "address": "Abdullahpaşa Mahallesi, Hükümet Caddesi No:17/B İliç / Erzincan",
-        "phone": "0 (541) 636-89-83",
-        "loc": "39.455162,38.5628"
+        "address": "Abdullahpaşa Mahallesi, Hükümet Caddesi No:4/Z-1 İliç / Erzincan",
+        "phone": "0 (446) 711-24-00",
+        "loc": "39.456454,38.564252"
       }
     ],
     "kemah": [],
@@ -3154,14 +3193,22 @@
         "loc": "39.899171,38.768184"
       }
     ],
-    "tercan": [],
+    "tercan": [
+      {
+        "name": "YENİ BARIŞ ECZANESİ",
+        "dist": "TERCAN",
+        "address": "Kazım Karabekir Mahallesi, Kervansaray Caddesi No:13/C Tercan / Erzincan",
+        "phone": "0(446)441-25-25",
+        "loc": "39.77854,40.38046"
+      }
+    ],
     "üzümlü": [
       {
-        "name": "GÜVEN ECZANESİ",
+        "name": "ÜZÜMLÜ ECZANESİ",
         "dist": "ÜZÜMLÜ",
-        "address": "Fatih Mahallesi, Erzincan Bulvarı No:114/A Üzümlü / Erzincan",
-        "phone": "0(446)502-64-24",
-        "loc": "39.69794,39.68391"
+        "address": "Fatih Mahallesi, Üzümlü / Erzincan",
+        "phone": "0 (446) 411-23-13",
+        "loc": "39.697854,39.683889"
       }
     ]
   },
@@ -3229,11 +3276,11 @@
     ],
     "karaçoban": [
       {
-        "name": "ÇİĞDEM ECZANESİ",
+        "name": "MERKEZ RESULOĞULLARI ECZANESİ",
         "dist": "KARAÇOBAN",
-        "address": "Bahçeli Mahallesi, Cumhuriyet Caddesi No:205 Karaçoban / Erzurum",
-        "phone": "0(442)591-28-28",
-        "loc": "39.350739,42.112435"
+        "address": "Kavaklı Mahallesi, Hastane Caddesi, No:32/C-Z.1 Karaçoban / Erzurum",
+        "phone": "0(442)591-30-30",
+        "loc": "39.347629,42.098708"
       }
     ],
     "karayazi": [
@@ -3295,11 +3342,11 @@
     ],
     "tortum": [
       {
-        "name": "TAŞBAŞI ECZANESİ",
+        "name": "TORTUM ECZANESİ",
         "dist": "TORTUM",
-        "address": "Alparslan Mahallesi, Erzurum Caddesi No:8/44 Tortum / Erzurum",
-        "phone": "0(536)920-07-36",
-        "loc": "40.29655,41.55059"
+        "address": "Yavuz Sultan Selim Mahallesi, Mebus Abubekir Akay Caddesi No:8/A Tortum / Erzurum",
+        "phone": "0(546)417-69-84",
+        "loc": "40.29966,41.54366"
       }
     ],
     "uzundere": [
@@ -3369,15 +3416,7 @@
       }
     ],
     "mi̇halgazi̇": [],
-    "mi̇haliççik": [
-      {
-        "name": "DADAK ECZANESİ",
-        "dist": "MİHALIÇÇIK",
-        "address": "Medrese Mahallesi, Cumhuriyet Meydanı No:27/A Mihalıççık / Eskişehir",
-        "phone": "0(554)442-02-68",
-        "loc": "39.8667,31.4957"
-      }
-    ],
+    "mi̇haliççik": [],
     "odunpazari": [
       {
         "name": "NEFES ECZANESİ",
@@ -3463,11 +3502,11 @@
     ],
     "i̇slahi̇ye": [
       {
-        "name": "ZELİŞ ECZANESİ",
+        "name": "DEMİR ECZANESİ",
         "dist": "İSLAHİYE",
-        "address": "Beyler Mahallesi Barazi Caddesi 168 Nolu Sokak No:2B",
-        "phone": "0(546)803-90-60",
-        "loc": "37.06675232813354,37.38321304321289"
+        "address": "Çamlıca Mahallesi İsmet Paşa Sokak No:29/A",
+        "phone": "0(540)411-27-40",
+        "loc": "37.026222,36.634752"
       }
     ],
     "karkamiş": [],
@@ -3551,53 +3590,46 @@
     ],
     "şehi̇tkami̇l": [
       {
-        "name": "TABAKHANE VAHDET ECZANESİ",
+        "name": "ŞEYMA ECZANESİ",
         "dist": "ŞEHİTKAMİL",
-        "address": "Çakmak Mahallesi, Köprü Sokak, No:5/B Şehitkamil / Gaziantep",
-        "phone": "0(342)324-10-25",
-        "loc": "37.06897302,37.38375216"
+        "address": "29 Ekim Mahallesi 81053 Nolu Sokak No:30/B Şehitkamil / Gaziantep",
+        "phone": "0(342)226-00-66",
+        "loc": "37.0622857447324,37.4057299564144"
       },
       {
-        "name": "Ü.KASAPBAŞI ECZANESİ",
+        "name": "MERVE ECZANESİ",
         "dist": "ŞEHİTKAMİL",
-        "address": "Fevzi Çakmak Bulvarı No:34/B Şehitkamil / Gaziantep",
-        "phone": "0(342)336-07-31",
-        "loc": "37.0653379,37.362635"
+        "address": "Güvenevler Mahallesi, 29023 Nolu Cadde No:2/BA Şehitkamil / Gaziantep",
+        "phone": "0(507)237-37-27",
+        "loc": "37.08405,37.345967"
       },
       {
-        "name": "YASEMEN ECZANESİ",
+        "name": "KÖRFEZ ECZANESİ",
         "dist": "ŞEHİTKAMİL",
-        "address": "Mücahitler Mahallesi, Kudüs Caddesi, Kahraman Plaza No:37/B Şehitkamil / Gaziantep",
-        "phone": "0(546)157-72-77",
-        "loc": "37.0761,37.3697"
+        "address": "Çamlıtepe Mahallesi 153040 Nolu Cadde No:5/G",
+        "phone": "0 (555) 001-27-27",
+        "loc": "37.132191,37.42108"
       },
       {
-        "name": "PELİN ECZANESİ",
+        "name": "DİDEM ECZANESİ",
         "dist": "ŞEHİTKAMİL",
-        "address": "Pir Sultan Mahallesi 29036 nolu sokak. No:10/ A (Şehitkamil Devlet Hastanesi Acil Karşısı )",
-        "phone": "0(342)220-77-11",
-        "loc": "37.058023,37.379981"
+        "address": "Mücahitler Mahallesi, Ali Fuat Cebesoy Bulvarı No:42/C Şehitkamil / Gaziantep",
+        "phone": "0(539)613-43-36",
+        "loc": "37.072914,37.369131"
       },
       {
-        "name": "NURSENA MARAŞLI ECZANESİ",
+        "name": "SEHER ECZANESİ",
         "dist": "ŞEHİTKAMİL",
-        "address": "Değirmiçem Mahallesi, Mithat Enç Caddesi No:22/A Şehitkamil / Gaziantep",
-        "phone": "0 (530) 924-06-06",
-        "loc": "37.069908,37.362068"
+        "address": "Özgürlük Mahallesi, 68 Nolu Sokak No:52 Şehitkamil / Gaziantep",
+        "phone": "0(342)324-90-49",
+        "loc": "37.08984204,37.36805904"
       },
       {
-        "name": "MELİNA ECZANESİ",
+        "name": "ŞEKER ECZANESİ",
         "dist": "ŞEHİTKAMİL",
-        "address": "Batıkent Mahallesi Kürşat Tüzmen Bulvarı No:12/F",
-        "phone": "0(545)635-73-62",
-        "loc": "37.074157,37.338082"
-      },
-      {
-        "name": "KENT ECZANESİ",
-        "dist": "ŞEHİTKAMİL",
-        "address": "Burak Mahallesi, 06056 Nolu Sokak No:3/A Şehitkamil / Gaziantep",
-        "phone": "0 (501) 323-00-27",
-        "loc": "37.080493,37.324639"
+        "address": "Mücahitler Mahallesi, 52009 Nolu Caddesi, No:34/F Şehitkamil / Gaziantep",
+        "phone": "0(342)323-26-27",
+        "loc": "37.0676966643871,37.3468682162176"
       }
     ],
     "yavuzeli̇": [
@@ -3679,11 +3711,11 @@
     ],
     "keşap": [
       {
-        "name": "HOTMANOĞLU ECZANESİ",
+        "name": "ÖZTÜRK ECZANESİ",
         "dist": "KEŞAP",
-        "address": "Bozkurt Mahallesi, Atatürk Bulvarı No:2/D Keşap / Giresun",
-        "phone": "0(454)641-54-84",
-        "loc": "40.915424,38.513515"
+        "address": "Bozkurt Mahallesi, Atatürk Bulvarı No:51/D Keşap / Giresun",
+        "phone": "0(454)641-50-36",
+        "loc": "40.91576302,38.51362048"
       }
     ],
     "merkez": [],
@@ -3727,11 +3759,11 @@
   "gümüşhane": {
     "kelki̇t": [
       {
-        "name": "AYDİN ECZANESİ",
+        "name": "ERDEM ECZANESİ",
         "dist": "KELKİT",
-        "address": "Atatürk Mah. Zübeyde Hanim Cad.no:3/C",
-        "phone": "0(456)502-06-02",
-        "loc": "40.126672,39.435164"
+        "address": "Aydın Doğan Caddesi, Cumhuriyet Mahallesi, İlhan Sokak, No:100 Kelkit / Gümüşhane",
+        "phone": "0(456)317-17-47",
+        "loc": "40.129985,39.436227"
       }
     ],
     "köse": [
@@ -3745,11 +3777,11 @@
     ],
     "kürtün": [
       {
-        "name": "KARADENİZ ECZANESİ",
+        "name": "SİMGE ECZANESİ",
         "dist": "KÜRTÜN",
-        "address": "Aşağı Uluköy Mahallesi, Belediye Caddesi, Kürtün / Gümüşhane",
-        "phone": "0(456)711-63-67",
-        "loc": "40.70068803,39.08823804"
+        "address": "2.Transit Cadde No:3/B Kürtün / Gümüşhane",
+        "phone": "0(456)711-63-93",
+        "loc": "40.700709,39.08794284"
       }
     ],
     "merkez": [],
@@ -3794,18 +3826,18 @@
     ],
     "yüksekova": [
       {
-        "name": "BULUTLAR ECZANESİ",
+        "name": "CANAN ECZANESİ",
         "dist": "YÜKSEKOVA",
-        "address": "İnanlı Köyü Devlet Hastanesi karşısı No:1/1 Yüksekova / Hakkari",
-        "phone": "0(438)351-29-29",
-        "loc": "37.5679260325065,44.2296723439903"
+        "address": "Yüksekova Devlet Hastanesi karşısı Hastanesi Caddesi, No:18",
+        "phone": "0(438)351-24-64",
+        "loc": "37.5681066883672,44.2297670429767"
       },
       {
-        "name": "SİDAR ECZANESİ",
+        "name": "SU ECZANESİ",
         "dist": "YÜKSEKOVA",
-        "address": "Dize Mah.cengiz Topel Cad.no:57/A",
-        "phone": "0(438)351-08-80",
-        "loc": "37.570442,44.284249"
+        "address": "Yeni Mahalle Milli Egemenlik Caddesi No:4 Yüksekova / Hakkari",
+        "phone": "0(438)351-44-43",
+        "loc": "37.57157,44.281684"
       }
     ]
   },
@@ -3889,6 +3921,13 @@
     ],
     "i̇skenderun": [
       {
+        "name": "BÜLENT ECZANESİ",
+        "dist": "İSKENDERUN",
+        "address": "İsmet İnönü Mahallesi, 720 Sokak, No:11 İskenderun / Hatay",
+        "phone": "0(326)618-11-66",
+        "loc": "36.55634904,36.15776604"
+      },
+      {
         "name": "YERLİGÜL ECZANESİ",
         "dist": "İSKENDERUN",
         "address": "Çay Mahallesi, 1454.Sokak No:3/B İskenderun / Hatay",
@@ -3939,11 +3978,11 @@
     ],
     "reyhanli": [
       {
-        "name": "TECİRLİ ECZANESİ",
+        "name": "HACIOĞLU ECZANESİ",
         "dist": "REYHANLI",
-        "address": "Yeni Mah.atatürk Cad.68/A",
-        "phone": "0(326)413-33-03",
-        "loc": "36.261555,36.567636"
+        "address": "383 Sokak, No:64/A Reyhanlı / Hatay",
+        "phone": "0(326)413-55-66",
+        "loc": "36.275118,36.573844"
       }
     ],
     "samandağ": [
@@ -3996,11 +4035,11 @@
     "gönen": [],
     "keçi̇borlu": [
       {
-        "name": "KEÇİBORLU ECZANESİ",
+        "name": "DEMİR ECZANESİ",
         "dist": "KEÇİBORLU",
-        "address": "Hasanbey Mahallesi, Gürsel Caddesi, No:10 Keçiborlu / Isparta",
-        "phone": "0(246)541-40-54",
-        "loc": "37.943071,30.300691"
+        "address": "Tuzla Mahallesi, Refik Saydam Caddesi, No:18/A Keçiborlu / Isparta",
+        "phone": "0(246)541-43-18",
+        "loc": "37.947071,30.303968"
       }
     ],
     "merkez": [],
@@ -4014,7 +4053,15 @@
       }
     ],
     "sütçüler": [],
-    "şarki̇karaağaç": [],
+    "şarki̇karaağaç": [
+      {
+        "name": "İSMET TOSUN ECZANESİ",
+        "dist": "ŞARKİKARAAĞAÇ",
+        "address": "Ulvikale Mahallesi, 115 Sait Bilgiç Caddesi No:22/C Şarkikaraağaç / Isparta",
+        "phone": "0(246)411-33-53",
+        "loc": "38.084067,31.370715"
+      }
+    ],
     "uluborlu": [],
     "yalvaç": [
       {
@@ -4255,13 +4302,6 @@
     ],
     "arnavutköy": [
       {
-        "name": "KELEBEK ECZANESİ",
-        "dist": "ARNAVUTKÖY",
-        "address": "Anadolu Mahallesi, Güllübahçe Sokak., 32/A",
-        "phone": "0(212)567-07-08",
-        "loc": "41.185888,28.750051"
-      },
-      {
         "name": "ÇAĞLA ECZANESİ",
         "dist": "ARNAVUTKÖY",
         "address": "Nene Hatun Mahallesi, Rahman Sokak, 16/A",
@@ -4269,11 +4309,18 @@
         "loc": "41.198957,28.727647"
       },
       {
-        "name": "HADİMKÖY ECZANESİ",
+        "name": "KELEBEK ECZANESİ",
         "dist": "ARNAVUTKÖY",
-        "address": "Hastane Mahallesi Ayasofya Caddesi 9/A",
-        "phone": "+902127712325",
-        "loc": "41.1559021553871,28.6216777300095"
+        "address": "Anadolu Mahallesi, Güllübahçe Sokak., 32/A",
+        "phone": "0(212)567-07-08",
+        "loc": "41.185888,28.750051"
+      },
+      {
+        "name": "MALİ ECZANESİ",
+        "dist": "ARNAVUTKÖY",
+        "address": "Hastane Mahallesi, Hastane Sokak, No: 5/D",
+        "phone": "0(532)711-72-17",
+        "loc": "41.155724515843,28.619377488384"
       }
     ],
     "ataşehi̇r": [
@@ -4680,6 +4727,13 @@
         "address": "Ali Kuşcu Mahallesi, Yavuz Selim Caddesi, 6/A",
         "phone": "0(212)631-53-90",
         "loc": "41.022438,28.945273"
+      },
+      {
+        "name": "İLMİNUR ECZANESİ",
+        "dist": "FATİH",
+        "address": "Şehremini Mahallesi, Büyük Saray Meydanı Caddesi, 36/B",
+        "phone": "0(212)587-45-43",
+        "loc": "41.015335,28.929166"
       }
     ],
     "gazi̇osmanpaşa": [
@@ -4751,6 +4805,13 @@
         "loc": "40.9944383471191,29.0589988619136"
       },
       {
+        "name": "ERENKÖY RÜZGAR ECZANESİ",
+        "dist": "KADIKÖY",
+        "address": "Erenköy Mahallesi, Kantarcırıza Sokak, No:23/B",
+        "phone": "0(543)576-82-04",
+        "loc": "40.968118,29.074423"
+      },
+      {
         "name": "ESAT ECZANESİ",
         "dist": "KADIKÖY",
         "address": "Acıbadem Mahallesi, Tekin Sokak, 7CB",
@@ -4763,13 +4824,6 @@
         "address": "Rasimpaşa Mahallesi, Karakolhane Caddesi, 9A",
         "phone": "0(216)347-74-00",
         "loc": "40.9938658548944,29.0300247412946"
-      },
-      {
-        "name": "ERENKÖY RÜZGAR ECZANESİ",
-        "dist": "KADIKÖY",
-        "address": "Erenköy Mahallesi, Kantarcırıza Sokak, No:23/B",
-        "phone": "0(543)576-82-04",
-        "loc": "40.968118,29.074423"
       }
     ],
     "kağithane": [
@@ -4961,25 +5015,32 @@
     ],
     "sariyer": [
       {
-        "name": "MERKEZ ECZANESİ",
+        "name": "EMEL ECZANESİ",
         "dist": "SARIYER",
-        "address": "Ayazağa Mahallesi Şehit Naci Canan Tuncer (G. 24) Sokak 13/A",
-        "phone": "+902123321995",
-        "loc": "41.1159551834966,28.9995490637629"
+        "address": "Ferahevler Mahallesi, Adnan Kahveci Caddesi, 49",
+        "phone": "+902122623244",
+        "loc": "41.131758277447,29.040896964204"
       },
       {
-        "name": "GÜNEŞ ECZANESİ",
+        "name": "BURÇ ECZANESİ",
         "dist": "SARIYER",
-        "address": "Cumhuriyet Mahallesi, Arabayolu Caddesi, 58",
-        "phone": "+902122997367",
-        "loc": "41.146180990536,29.034147960476"
+        "address": "Ayazağa Mahallesi 101. Sokak 8/B",
+        "phone": "+905072894200",
+        "loc": "41.1202809522709,29.0005836608116"
       },
       {
-        "name": "AYLİN ECZANESİ (V)",
+        "name": "KÖY ECZANESİ",
         "dist": "SARIYER",
-        "address": "Kazım Karabekir Paşa Mahallesi, Gülbağlar Caddesi, 5/A",
-        "phone": "+902122717265",
-        "loc": "41.16025512396021,29.02660303865775"
+        "address": "Zekeriyaköy Mahallesi Prof. Dr. Oktay Sinanoğlu Caddesi No:6 - B Blok İç Kapı No: 12-13",
+        "phone": "2122622225",
+        "loc": "41.20246881156392,29.034754289485"
+      },
+      {
+        "name": "METE ECZANESİ",
+        "dist": "SARIYER",
+        "address": "Sarıyer Merkez Mahallesi, Sarıyer Deresi Sokak, 8",
+        "phone": "+902122421662",
+        "loc": "41.16896,29.056969"
       }
     ],
     "si̇li̇vri̇": [
@@ -5632,18 +5693,18 @@
         "loc": "38.422021,27.154172"
       },
       {
+        "name": "DEDEBAL ECZANESİ",
+        "dist": "KONAK",
+        "address": "Güneşli Mahallesi, 529/1 Sokak, No:26/A Konak / İzmir",
+        "phone": "0(232)256-88-87",
+        "loc": "38.401308,27.126427"
+      },
+      {
         "name": "MAYIS ECZANESİ",
         "dist": "KONAK",
         "address": "34 Sokak, No:3/C-D Güzelyalı Konak / İzmir",
         "phone": "0(232)246-55-44",
         "loc": "38.398276,27.079435"
-      },
-      {
-        "name": "ZAFERTEPE ECZANESİ",
-        "dist": "KONAK",
-        "address": "Güneşli Mahallesi, 526 Sokak, No:11/A Konak / İzmir",
-        "phone": "0(232)261-59-59",
-        "loc": "38.400844,27.128719"
       },
       {
         "name": "YENİ ZEYTİNLİK ECZANESİ",
@@ -5862,11 +5923,11 @@
         "loc": "41.242596,33.328539"
       },
       {
-        "name": "AKÇAOĞLU ECZANESİ",
+        "name": "ARAÇ ECZANESİ",
         "dist": "ARAÇ",
-        "address": "Yeni Mahallesi, Adıl Acar Caddesi, Veznedar Sokak No:60/A Araç / Kastamonu",
-        "phone": "0(366)362-20-20",
-        "loc": "41.243707,33.326377"
+        "address": "Kastamonu Caddesi No:72-B Araç / Kastamonu",
+        "phone": "0(366)362-12-99",
+        "loc": "41.2423,33.3274"
       }
     ],
     "azdavay": [
@@ -6016,11 +6077,43 @@
   },
   "kayseri": {
     "akkişla": [],
-    "bünyan": [],
-    "develi̇": [],
+    "bünyan": [
+      {
+        "name": "ZAMBAK ECZANESİ",
+        "dist": "BÜNYAN",
+        "address": "Yavuz Selim Mahallesi, 1800.Sokak No:8/I Bünyan / Kayseri",
+        "phone": "0(352)712-14-77",
+        "loc": "38.847187,35.871911"
+      }
+    ],
+    "develi̇": [
+      {
+        "name": "KILIÇ ECZANESİ",
+        "dist": "DEVELİ",
+        "address": "Ibrahımaga Mahallesi, İnönü Caddesi, No:3/B Develi / Kayseri",
+        "phone": "0(352)621-06-21",
+        "loc": "38.3868632,35.4895224"
+      }
+    ],
     "felahi̇ye": [],
-    "hacilar": [],
-    "i̇ncesu": [],
+    "hacilar": [
+      {
+        "name": "ERDEM ECZANESİ",
+        "dist": "HACILAR",
+        "address": "Yukarı Mahallesi, Menderes Caddesi No:11/C Hacılar / Kayseri",
+        "phone": "0(352)442-11-39",
+        "loc": "38.644793,35.450224"
+      }
+    ],
+    "i̇ncesu": [
+      {
+        "name": "İNCESU ECZANESİ",
+        "dist": "İNCESU",
+        "address": "Yeni Camii Mahallesi, İstiklal Caddesi No:10, İncesu / Kayseri",
+        "phone": "0(352)691-30-34",
+        "loc": "38.622186,35.177555"
+      }
+    ],
     "kocasi̇nan": [
       {
         "name": "YAKUT ECZANESİ",
@@ -6067,53 +6160,46 @@
     ],
     "meli̇kgazi̇": [
       {
-        "name": "REYHAN ECZANESİ",
+        "name": "MERHEM ECZANESİ",
         "dist": "MELİKGAZİ",
-        "address": "Bahçelievler Mahallesi, 2139. Sokak No:18/8 Melikgazi / Kayseri",
-        "phone": "0(352)502-51-71",
-        "loc": "38.778781,35.593162"
+        "address": "Gesi Cumhuriyet Mahallesi, Alparslan Türkeş Bulvarı Yavuz Sultan Selim Caddesi, Altınpark Kont. d Blok No:17/A Melikgazi / Kayseri",
+        "phone": "0(352)290-12-15",
+        "loc": "38.7858106,35.6181038"
       },
       {
-        "name": "AYŞE ECZANESİ",
+        "name": "BAŞAK AKSOY ECZANESİ",
         "dist": "MELİKGAZİ",
-        "address": "Şirintepe Mahallesi, 3139.Sokak No:8 Melikgazi / Kayseri",
-        "phone": "0(352)502-88-04",
-        "loc": "38.7451,35.5759"
+        "address": "Yıldırım Beyazıt Mahallesi, Şehit Üstteğmen Mustafa Şimşek Bulvarı No:140/B Melikgazi / Kayseri",
+        "phone": "0(352)437-18-88",
+        "loc": "38.72911,35.53076"
       },
       {
-        "name": "HAYAT ECZANESİ",
+        "name": "HİSAR ECZANESİ",
         "dist": "MELİKGAZİ",
-        "address": "Osmanlı Mahallesi, Edip Sokak, No: 5/C Eskişehir Bağları Melikgazi / Kayseri",
-        "phone": "0(352)231-77-25",
-        "loc": "38.689386,35.474932"
+        "address": "Hürriyet Mahallesi, Üsküdar Caddesi, No:20/B Melikgazi / Kayseri",
+        "phone": "0(352)222-09-06",
+        "loc": "38.717187,35.458856"
       },
       {
-        "name": "TEPE ECZANESİ",
+        "name": "SAKARYA ECZANESİ",
         "dist": "MELİKGAZİ",
-        "address": "Tacettin Veli Mahallesi, Lalezade Caddesi, No:45/B Melikgazi / Kayseri",
-        "phone": "0(352)222-90-14",
-        "loc": "38.7135947,35.4946818"
+        "address": "Sakarya Mahallesi, Doğanyurt Caddesi No:26/2 Melikgazi / Kayseri",
+        "phone": "0(352)513-27-86",
+        "loc": "38.73586,35.40909"
       },
       {
-        "name": "MELİKGAZİ ECZANESİ",
+        "name": "NİLGÜN ECZANESİ",
         "dist": "MELİKGAZİ",
-        "address": "Alpaslan Mahallesi, Mustafa Şimşek Caddesi, Gökçefidan Sokak No:13/A Melikgazi / Kayseri",
-        "phone": "0(352)223-19-20",
-        "loc": "38.724808,35.514234"
+        "address": "Osmanlı Mahallesi, Edip Geçidi No:1 Melikgazi / Kayseri",
+        "phone": "0(352)347-08-44",
+        "loc": "38.689603,35.474877"
       },
       {
-        "name": "KAŞIKÇI ECZANESİ",
+        "name": "YAĞCI ECZANESİ",
         "dist": "MELİKGAZİ",
-        "address": "Sakarya Mahallesi, Anafartalar E.Yıldırım Bulvarı No:31/B Melikgazi / Kayseri",
-        "phone": "0(352)326-74-74",
-        "loc": "38.741246,35.400717"
-      },
-      {
-        "name": "HÜLYA BARAN ECZANESİ",
-        "dist": "MELİKGAZİ",
-        "address": "Esenyurt Mahallesi, Kavaklık Caddesi No:4/B Melikgazi / Kayseri",
-        "phone": "0 (352) 502-28-98",
-        "loc": "38.698474,35.49304"
+        "address": "Tacettin Veli Mahallesi, Deliklitaş Caddesi, No:23/A Melikgazi / Kayseri",
+        "phone": "0(352)225-83-01",
+        "loc": "38.712252,35.493075"
       }
     ],
     "özvatan": [],
@@ -6136,49 +6222,65 @@
         "loc": "38.70297,35.55305"
       }
     ],
-    "tomarza": [],
-    "yahyali": [],
+    "tomarza": [
+      {
+        "name": "SOYATA ECZANESİ",
+        "dist": "TOMARZA",
+        "address": "Cumhuriyet Mahallesi, Kayseri Caddesi, No:32/B Tomarza / Kayseri",
+        "phone": "0(352)661-33-65",
+        "loc": "38.453344,35.800002"
+      }
+    ],
+    "yahyali": [
+      {
+        "name": "İRFAN ECZANESİ",
+        "dist": "YAHYALI",
+        "address": "Gazibeyli Mahallesi, Mehmet Türkmenoğlu Caddesi, No:34/H Yahyalı / Kayseri",
+        "phone": "0(352)611-93-00",
+        "loc": "38.108285,35.361272"
+      }
+    ],
     "yeşi̇lhi̇sar": [
       {
-        "name": "ÖMÜR ECZANESİ",
+        "name": "BÜŞRA ECZANESİ",
         "dist": "YEŞİLHİSAR",
-        "address": "Cumhuriyet Caddesi, No:1, Köşk Mahallesi, Yeşilhisar / Kayseri",
-        "phone": "0(352)651-26-24",
-        "loc": "38.352588,35.088508"
+        "address": "Köşk Mahallesi İstasyon Caddesi No:7/ B Yeşilhisar / Kayseri",
+        "phone": "0(352)651-40-30",
+        "loc": "38.356674,35.085884"
       }
     ]
   },
   "kırklareli": {
     "babaeski̇": [
       {
-        "name": "HAŞİMLER ECZANESİ",
+        "name": "NİLAY ECZANESİ",
         "dist": "BABAESKİ",
-        "address": "Gazi Osman Paşa Mahallesi, 597 Nolu Sokak No:8 Babaeski / Kırklareli",
-        "phone": "0(288)572-10-87",
-        "loc": "41.436331,27.092742"
+        "address": "Gazi Kemal Mahallesi, Fatih Caddesi, No:79/A Babaeski / Kırklareli",
+        "phone": "0(288)512-85-50",
+        "loc": "41.429322,27.093218"
       },
       {
-        "name": "BÜYÜK MANDIRA ECZANESİ",
+        "name": "ALPULLU ECZANESİ",
         "dist": "BABAESKİ",
-        "address": "Hatip Mahallesi, Atatürk Caddesi No:111 Mandıra Babaeski / Kırklareli",
-        "phone": "0(288)533-42-10",
-        "loc": "41.349999,27.093378"
+        "address": "Şeker Mahallesi, Kenan Evren Caddesi, No:15 Alpullu Babaeski / Kırklareli",
+        "phone": "0(288)523-22-22",
+        "loc": "41.369486,27.142421"
       },
       {
-        "name": "NERGİZ ECZANESİ",
+        "name": "SERAP ECZANESİ",
         "dist": "BABAESKİ",
-        "address": "Şeker Mahallesi, Kenan Evren Caddesi No:12/B Alpullu Babaeski / Kırklareli",
-        "phone": "0(288)523-12-07",
-        "loc": "41.368662,27.142139"
+        "address": "Hatip Mahallesi, Atatürk Caddesi, No:85/A Mandıra Babaeski / Kırklareli",
+        "phone": "0(288)533-46-26",
+        "loc": "41.430128,27.092066"
       }
     ],
     "demi̇rköy": [
       {
-        "name": "BAŞAK ECZANESİ",
+        "name": "DUROĞLU ECZANESİ",
         "dist": "DEMİRKÖY",
-        "address": "Hamdiye Mahallesi, Cumhuriyet Meydanı No:11/B Demirköy / Kırklareli",
-        "phone": "0(288)681-65-99",
-        "loc": "41.824888,27.7667129"
+        "address": "Orhaniye Mahallesi, İğneada Caddesi No:30/A Demirköy / Kırklareli",
+        "phone": "0(288)681-65-68",
+        "loc": "41.82459,27.76834"
       }
     ],
     "kofçaz": [],
@@ -6206,7 +6308,15 @@
       }
     ],
     "merkez": [],
-    "pehli̇vanköy": [],
+    "pehli̇vanköy": [
+      {
+        "name": "DALGIÇ ECZANESİ",
+        "dist": "PEHLİVANKÖY",
+        "address": "Kazım Dirik Mahallesi, Ecz. Mahmut Tuna Caddesi, No:4/C Pehlivanköy / Kırklareli",
+        "phone": "0(288)714-10-39",
+        "loc": "41.347626,26.917388"
+      }
+    ],
     "pinarhi̇sar": [
       {
         "name": "DALCA ECZANESİ",
@@ -6243,11 +6353,11 @@
     "merkez": [],
     "mucur": [
       {
-        "name": "MUCUR ECZANESİ",
+        "name": "SAĞLIK ECZANESİ",
         "dist": "MUCUR",
-        "address": "Yenice Mahallesi, Enver Paşa Caddesi, No:34, Mucur, Kırşehir",
-        "phone": "0(386)812-45-88",
-        "loc": "39.063624,34.376545"
+        "address": "Yenice Mahallesi, Enver Paşa Caddesi No:5, Mucur / Kırşehir",
+        "phone": "0(386)812-47-69",
+        "loc": "39.063298,34.376209"
       }
     ]
   },
@@ -6379,6 +6489,13 @@
         "loc": "40.82310999,29.92676796"
       },
       {
+        "name": "YENİ ECZANESİ",
+        "dist": "İZMİT",
+        "address": "Cedit Mahallesi, Devlet Hastanesi Sokak, No:28/A İzmit",
+        "phone": "0(262)324-40-11",
+        "loc": "40.7668013085491,29.9375640552846"
+      },
+      {
         "name": "TÜRKANT ECZANESİ",
         "dist": "İZMİT",
         "address": "Ömerağa Mahallesi, Hafız Şerif Sokak No:5 İzmit / Kocaeli",
@@ -6450,108 +6567,100 @@
     "akören": [],
     "akşehi̇r": [
       {
-        "name": "ŞAHİN ECZANESİ",
+        "name": "ERDEM ECZANESİ",
         "dist": "AKŞEHİR",
-        "address": "Yarenler Mahallesi, Mustafa Kemal Paşa Caddesi No:320/C Akşehir / Konya",
-        "phone": "0(332)813-68-04",
-        "loc": "38.36991,31.4077"
+        "address": "Altunkalem Mahallesi, 28616 Sokak, No:20/A Akşehir / Konya",
+        "phone": "0(332)812-38-28",
+        "loc": "38.363547,31.414575"
       }
     ],
-    "altineki̇n": [
-      {
-        "name": "ELMALI ECZANESİ",
-        "dist": "ALTINEKİN",
-        "address": "Ölmez Mahallesi, Hastane Sokak, No:31/G Altınekin / Konya",
-        "phone": "0(332)631-25-75",
-        "loc": "38.307239,32.863307"
-      }
-    ],
+    "altineki̇n": [],
     "beyşehi̇r": [
       {
-        "name": "İRFAN ECZANESİ",
+        "name": "ALTINMADEN ECZANESİ",
         "dist": "BEYŞEHİR",
-        "address": "Hacı Armağan Mahallesi, 40755 Sokak, No:3/A Beyşehir",
-        "phone": "0(332)512-33-34",
-        "loc": "37.6797173,31.7236991"
+        "address": "Esentepe Mahallesi, 40525. Sokak, No:2/H Beyşehir",
+        "phone": "0(332)512-00-11",
+        "loc": "37.674907,31.7233799"
       }
     ],
     "bozkir": [
       {
-        "name": "YENİ SAĞLAM ECZANESİ",
+        "name": "ŞAKİROĞLU ECZANESİ",
         "dist": "BOZKIR",
-        "address": "Yukarı Mahallesi, Fevzi Paşa Caddesi, No:9 Bozkır",
-        "phone": "0(332)426-11-54",
-        "loc": "37.1893923,32.2447974"
+        "address": "Yukarı Mahallesi, Fevzi Paşa Caddesi, No:1 Bozkır",
+        "phone": "0(332)426-12-99",
+        "loc": "37.189596,32.244716"
       }
     ],
     "ci̇hanbeyli̇": [
       {
-        "name": "BÜŞRA ECZANESİ",
+        "name": "KÖKER ECZANESİ",
         "dist": "CİHANBEYLİ",
-        "address": "Köprübaşı Mahallesi, İnönü Caddesi, No:65/A-B Cihanbeyli",
-        "phone": "0(332)673-25-26",
-        "loc": "38.654908,32.927315"
+        "address": "Atçeken Mahallesi, Hastane Caddesi, No:54/D Cihanbeyli",
+        "phone": "0(332)673-11-21",
+        "loc": "38.664434,32.920973"
       },
       {
-        "name": "YENİCEOBA ECZANESİ",
+        "name": "DENİZ ECZANESİ",
         "dist": "CİHANBEYLİ",
-        "address": "Yeniceoba Mahallesi, Yeniceoba Caddesi No:110/A Cihanbeyli / Konya",
-        "phone": "0(332)676-10-74",
-        "loc": "38.870156,32.791718"
+        "address": "Yeniceoba Mahallesi, Yeniceoba Caddesi, No:73/G Cihanbeyli",
+        "phone": "0(332)676-28-27",
+        "loc": "38.8708894,32.7893208"
       }
     ],
     "çelti̇k": [
       {
-        "name": "KAÇMAZ ECZANESİ",
+        "name": "GÜLLECİ ECZANESİ",
         "dist": "ÇELTİK",
-        "address": "Fatih Mahallesi, 70025.Sokak No:5/A Çeltik / Konya",
-        "phone": "0(542)638-80-26",
-        "loc": "39.021655,31.792052"
+        "address": "Bahçelievler Mahallesi, 70619. Sokak, No:6/A Çeltik",
+        "phone": "0(332)871-27-77",
+        "loc": "39.0255132,31.7994178"
       }
     ],
     "çumra": [
       {
-        "name": "YENİ MERKEZ ECZANESİ",
+        "name": "YENİ ÖZKAN ECZANESİ",
         "dist": "ÇUMRA",
-        "address": "Meydan Mahallesi, Hastane Caddesi, No:9A - 9B Çumra",
-        "phone": "0(332)447-44-88",
-        "loc": "37.57339,32.74627"
+        "address": "Bakkalbaşı Mahallesi, 73402.Sokak No:5/A Çumra / Konya",
+        "phone": "0(332)407-00-10",
+        "loc": "37.571096,32.773372"
       }
     ],
     "derbent": [],
     "derebucak": [],
     "doğanhi̇sar": [
       {
-        "name": "UYSAL ECZANESİ",
+        "name": "HİSAR ECZANESİ",
         "dist": "DOĞANHİSAR",
-        "address": "Pazar Mahallesi, 84815 Sokak No:4/1 Doğanhisar / Konya",
-        "phone": "0(332)556-20-21",
-        "loc": "38.141888,31.68371"
+        "address": "Pazar Mahallesi, İsmet Paşa Bulvarı No:69 Doğanhisar / Konya",
+        "phone": "0(332)556-12-75",
+        "loc": "38.145218,31.677208"
       }
     ],
     "emi̇rgazi̇": [
       {
-        "name": "ONUR KOCAMAN ECZANESİ",
+        "name": "BİRLİK ECZANESİ",
         "dist": "EMİRGAZİ",
-        "address": "Akmescit Mahallesi, Şehit Ali Kocatürk Caddesi No:2, Emirgazi / Konya",
-        "phone": "0(332)220-00-87",
-        "loc": "37.899992,33.83443"
+        "address": "Camikebir Mahallesi, Milli Egemenlik Caddesi, No:37, Emirgazi / Konya",
+        "phone": "0(332)747-21-38",
+        "loc": "37.903356,33.835904"
       }
     ],
     "ereğli̇": [
       {
-        "name": "İSTASYON ECZANESİ",
+        "name": "LOKMAN HEKİM ECZANESİ",
         "dist": "EREĞLİ",
-        "address": "Kazancı Mahallesi, 90312. Sokak, Soysal Apt. No:1/A Ereğli",
-        "phone": "0(332)710-25-25",
-        "loc": "37.508332,34.054487"
+        "address": "Hacı Mustafa Mahallesi, Zümrüt Sokak, No:20/A Ereğli",
+        "phone": "0(332)777-00-42",
+        "loc": "37.522377,34.04751"
       },
       {
-        "name": "SAMURLU ECZANESİ",
+        "name": "FAKÜLTE ECZANESİ",
         "dist": "EREĞLİ",
-        "address": "Camikebir Mahallesi, Şehit Ömer Halisdemir Caddesi A-Blok No:36-F Ereğli / Konya",
-        "phone": "0(332)710-10-45",
-        "loc": "37.5200194,34.0601317"
+        "address": "Kazancı Mahallesi, Küsere Köprü Caddesi, Tophanoğlu Apt. No:44/A Ereğli / Konya",
+        "phone": "0(332)712-46-64",
+        "loc": "37.5088,34.0579"
       }
     ],
     "güneysinir": [
@@ -6565,158 +6674,165 @@
     ],
     "hadi̇m": [
       {
-        "name": "MEHMET ECZANESİ",
+        "name": "KOZAN ECZANESİ",
         "dist": "HADİM",
-        "address": "Taş Pınar Mahallesi, Hadimi Caddesi No:10/C Hadim / Konya",
-        "phone": "0(332)246-14-44",
-        "loc": "36.986359,32.454392"
+        "address": "Taş Pınar Mahallesi, Hadimi Caddesi No:36 Hadim / Konya",
+        "phone": "0 (332) 418-17-44",
+        "loc": "36.986295,32.455089"
       }
     ],
     "halkapinar": [],
     "hüyük": [
       {
-        "name": "BİLİR ECZANESİ",
+        "name": "ERGÜL ECZANESİ",
         "dist": "HÜYÜK",
-        "address": "Bahçelievler Mahallesi, Fatih Caddesi No:6, Hüyük / Konya",
-        "phone": "0(332)543-20-07",
-        "loc": "37.951768,31.598477"
+        "address": "Bahçelievler Mahallesi, 110214. Sokak No:10/A Hüyük / Konya",
+        "phone": "0(332)512-44-47",
+        "loc": "37.952799,31.598001"
       }
     ],
     "ilgin": [
       {
-        "name": "SERİN ECZANESİ",
+        "name": "HACIÖMER ECZANESİ",
         "dist": "ILGIN",
-        "address": "Camiatik Mahallesi, Nevzat İspir Caddesi, No:44 Ilgın",
-        "phone": "0(332)881-65-85",
-        "loc": "38.2818419,31.9153028"
+        "address": "Camiatik Mahallesi, Muhsin Yazıcıoğlu Caddesi, Hacı Ömer İş Merkezi No:66 Ilgın / Konya",
+        "phone": "0(332)881-61-71",
+        "loc": "38.2808269,31.9158386"
       }
     ],
     "kadinhani": [
       {
-        "name": "GÜZEŞ ECZANESİ",
+        "name": "GÜNEŞ ECZANESİ",
         "dist": "KADINHANI",
-        "address": "Ünveren Mahallesi Konya Caddesi No:169/A Kadınhanı / Konya",
-        "phone": "0(332)834-28-78",
-        "loc": "38.24004,32.211337"
+        "address": "Tepebaşı Mahallesi, Konya Caddesi, 161/1 Kadınhanı/ Konya",
+        "phone": "0(332)834-31-50",
+        "loc": "38.238743,32.233788"
       }
     ],
     "karapinar": [
       {
-        "name": "DERMAN ECZANESİ",
+        "name": "BAŞAK ECZANESİ",
         "dist": "KARAPINAR",
-        "address": "Ulus Mahallesi, 133215. Sokak, C Blok No:2/A Karapınar",
-        "phone": "0(332)755-81-81",
-        "loc": "37.715135,33.554763"
+        "address": "Hacı Ömerli Mahallesi, Konya Caddesi No:21/A Karapınar / Konya",
+        "phone": "0(332)755-14-63",
+        "loc": "37.7151594,33.5452288"
       }
     ],
     "karatay": [
       {
-        "name": "ELİF ATEŞ ECZANESİ",
+        "name": "LARENDE ECZANESİ",
         "dist": "KARATAY",
-        "address": "Akçeşme Mahallesi, Heyamola Sokak, No1/a Karatay/ Konya",
-        "phone": "0(332)351-82-28",
-        "loc": "37.866551,32.503526"
+        "address": "Şemsi Tebrizi Mahallesi, Botsalı Sokak, No:21/A Karatay/ Konya",
+        "phone": "0(332)241-52-53",
+        "loc": "37.875586,32.497906"
       },
       {
-        "name": "LOKMAN ECZANESİ",
+        "name": "KALEM ECZANESİ",
         "dist": "KARATAY",
-        "address": "Nakipoğlu Mahallesi, İstanbul Caddesi, Mavi Saray İş Merkezi No:58/C Karatay / Konya",
-        "phone": "0(332)351-73-48",
-        "loc": "37.874197,32.501535"
+        "address": "İstiklal Mahallesi, Şehit Bayram Olgun Caddesi No:3/E Karatay / Konya",
+        "phone": "0(332)320-03-02",
+        "loc": "37.8551,32.55053"
       }
     ],
     "kulu": [
       {
-        "name": "AKAN ECZANESİ",
+        "name": "AKYEL ECZANESİ",
         "dist": "KULU",
-        "address": "Camikebir Mahallesi, Atatürk Caddesi, No:41/D Kulu",
-        "phone": "0(332)641-60-88",
-        "loc": "39.0911811,33.0761471"
+        "address": "Camikebir Mahallesi, Ziya Gökalp Caddesi No:1/A Kulu / Konya",
+        "phone": "0(332)641-65-48",
+        "loc": "39.090634,33.080108"
       }
     ],
     "meram": [
       {
-        "name": "AVİVA ECZANESİ",
+        "name": "SİMA ECZANESİ",
         "dist": "MERAM",
-        "address": "Yenişehir Mahallesi, Gazze Caddesi No:39/C Meram / Konya",
-        "phone": "0(332)236-06-63",
-        "loc": "37.8431,32.4718"
+        "address": "Saadet Mahallesi, Söğütlü Sokak, No:69/B Meram",
+        "phone": "0(332)321-03-73",
+        "loc": "37.859823,32.483748"
       },
       {
-        "name": "PAZAR ECZANESİ",
+        "name": "FATİH ECZANESİ",
         "dist": "MERAM",
-        "address": "Abdülaziz Mahallesi, Sahipata Caddesi, No:202/D Meram / Konya",
-        "phone": "0(332)352-60-08",
-        "loc": "37.866232,32.4896585"
+        "address": "Aşkan Mahallesi, Halil Çavuş Sokak, No:14/A Meram",
+        "phone": "0(332)323-23-23",
+        "loc": "37.8665622,32.4482099"
+      },
+      {
+        "name": "ŞATO ECZANESİ",
+        "dist": "MERAM",
+        "address": "Abdülaziz Mahallesi, Hocahasan Sokak Zühre Apartmanı No:7/A Meram / Konya",
+        "phone": "0(332)352-06-56",
+        "loc": "37.870257,32.485412"
       }
     ],
     "sarayönü": [
       {
-        "name": "AYŞE ÇINAR ECZANESİ",
+        "name": "ÖZ ŞAHİN ECZANESİ",
         "dist": "SARAYÖNÜ",
-        "address": "Fatih Mahallesi, Tahir Çelik Caddesi No:87/A Sarayönü / Konya",
-        "phone": "0(553)610-61-28",
-        "loc": "38.261034,32.405398"
+        "address": "Fatih Mahallesi, Yalçın Caddesi, No:9/A Sarayönü / Konya",
+        "phone": "0(332)617-11-75",
+        "loc": "38.2607,32.406836"
       }
     ],
     "selçuklu": [
       {
-        "name": "FURKAN ECZANESİ",
+        "name": "ŞAFAK ECZANESİ",
         "dist": "SELÇUKLU",
-        "address": "Yazır Mahallesi, Şehit Erkan Özbalcı Sokak No:16/B Selçuklu / Konya",
-        "phone": "0 (332) 265-66-55",
-        "loc": "37.95647,32.51004"
+        "address": "Akşemsettin Mahallesi, Anadolu Caddesi, No:9/C Selçuklu/ Konya",
+        "phone": "0(332)247-13-64",
+        "loc": "37.904462,32.458709"
       },
       {
-        "name": "LİMON ECZANESİ",
+        "name": "MURAT ECZANESİ",
         "dist": "SELÇUKLU",
-        "address": "Fatih Mahallesi, Bülbüllü Sokak, No:76 Selçuklu / Konya",
-        "phone": "0(332)237-45-23",
-        "loc": "37.910782,32.501604"
+        "address": "Selçuk Mahallesi, Harzami Sokak, No:6/A Selçuklu/ Konya",
+        "phone": "0(332)323-04-33",
+        "loc": "37.878132,32.469127"
       },
       {
-        "name": "EYÜP SULTAN ECZANESİ",
+        "name": "ORGANİK ECZANESİ",
         "dist": "SELÇUKLU",
-        "address": "Cumhuriyet Mahallesi, Kandil Sokak No:6/D Selçuklu / Konya",
-        "phone": "0(332)248-24-84",
-        "loc": "37.936428,32.51047"
+        "address": "Beyhekim Mahallesi, Fırat Caddesi No:16/F Selçuklu / Konya",
+        "phone": "0 (501) 323-30-27",
+        "loc": "37.99483,32.51375"
       },
       {
-        "name": "GÜLŞEN ECZANESİ",
+        "name": "MERAM TIP ECZANESİ",
         "dist": "SELÇUKLU",
-        "address": "Hocacihan Mahallesi Saray Caddesi No: 123A Selçuklu / Konya",
-        "phone": "0 (332) 322-20-20",
-        "loc": "37.89139541,32.44132698"
+        "address": "Hocacihan Mahallesi, Şehit Ali Dığrak Caddesi No:1AO Selçuklu / Konya",
+        "phone": "0 (507) 077-42-00",
+        "loc": "37.883237,32.43209"
       },
       {
-        "name": "OĞLAKÇI ECZANESİ",
+        "name": "ÖZ ŞAFAK ECZANESİ",
         "dist": "SELÇUKLU",
-        "address": "Bosna Hersek Mahallesi, Osmanlı Caddesi, No:4J Selçuklu",
-        "phone": "0(332)233-15-08",
-        "loc": "38.00929,32.5213"
+        "address": "Sancak Mahallesi, Sevenler Sokak, No:8/A Selçuklu",
+        "phone": "0(332)255-52-04",
+        "loc": "37.96582,32.51643"
       },
       {
-        "name": "HANDE ECZANESİ",
+        "name": "MALAZGİRT ECZANESİ",
         "dist": "SELÇUKLU",
-        "address": "Akşemsettin Mahallesi, Saray Caddesi, No:4/3 Selçuklu / Konya",
-        "phone": "0(332)247-77-33",
-        "loc": "37.884955,32.45687"
+        "address": "Malazgirt Mahallesi, Tuna Caddesi, No:2A Selçuklu / Konya",
+        "phone": "0(332)248-10-71",
+        "loc": "37.92861,32.49749"
       },
       {
-        "name": "ESRA AYHAN ECZANESİ",
+        "name": "YENİ ECZANESİ",
         "dist": "SELÇUKLU",
-        "address": "Ferit Paşa Mahallesi, Yük. Müh. Ümit Bahadırtürk Sokak, No:20/E Selçuklu",
-        "phone": "0(332)302-86-36",
-        "loc": "37.884489,32.489908"
+        "address": "Feritpaşa Mahallesi, Nalcacı Caddesi, No:23/A Selçuklu",
+        "phone": "0(332)233-55-84",
+        "loc": "37.88231,32.489408"
       }
     ],
     "seydi̇şehi̇r": [
       {
-        "name": "OLCAY ECZANESİ",
+        "name": "ZÜLAL ECZANESİ",
         "dist": "SEYDİŞEHİR",
-        "address": "Ulukapı Mahallesi, Necati Kalaycıoğlu Caddesi, No:26A Seydişehir",
-        "phone": "0(332)582-32-58",
-        "loc": "37.41948,31.85259"
+        "address": "Hacıseyitali Mahallesi, Hürriyet Caddesi No:22/A Seydişehir / Konya",
+        "phone": "0(332)582-99-66",
+        "loc": "37.41929,31.847855"
       }
     ],
     "taşkent": [],
@@ -6732,24 +6848,16 @@
     "yalihüyük": [],
     "yunak": [
       {
-        "name": "ÖZ SAĞLIK ECZANESİ",
+        "name": "GÖKPINAR ECZANESİ",
         "dist": "YUNAK",
-        "address": "Yeni Mahallesi, Ankara Caddesi, No:7/1 Yunak",
-        "phone": "0(332)851-03-07",
-        "loc": "38.814834,31.734929"
+        "address": "Karataş Mahallesi, Uzun Caddesi, No:99 Yunak",
+        "phone": "0(332)851-35-95",
+        "loc": "38.821145,31.727007"
       }
     ]
   },
   "kütahya": {
-    "altintaş": [
-      {
-        "name": "MERKEZ ECZANESİ",
-        "dist": "ALTINTAŞ",
-        "address": "İstiklal Mahallesi, Hürriyet Caddesi, No:78 Altıntaş / Kütahya",
-        "phone": "0(274)311-26-97",
-        "loc": "39.05564796,30.10791384"
-      }
-    ],
+    "altintaş": [],
     "aslanapa": [
       {
         "name": "ASLANAPA ECZANESİ",
@@ -6836,8 +6944,24 @@
     ]
   },
   "malatya": {
-    "akçadağ": [],
-    "arapgi̇r": [],
+    "akçadağ": [
+      {
+        "name": "ARGA ECZANESİ",
+        "dist": "AKÇADAĞ",
+        "address": "Kültür Mahallesi, Ziya Gökalp Caddesi, Akçadağ / Malatya",
+        "phone": "0(422)417-12-00",
+        "loc": "38.34365301,37.97038296"
+      }
+    ],
+    "arapgi̇r": [
+      {
+        "name": "ŞİFA ECZANESİ",
+        "dist": "ARAPGİR",
+        "address": "Atatürk Caddesi, Arapgir / Malatya",
+        "phone": "0 (422) 811-24-29",
+        "loc": "39.042549,38.490228"
+      }
+    ],
     "arguvan": [],
     "battalgazi̇": [
       {
@@ -6862,19 +6986,51 @@
         "loc": "38.42675298,38.36676384"
       }
     ],
-    "darende": [],
-    "doğanşehi̇r": [],
+    "darende": [
+      {
+        "name": "DARENDE ECZANESİ",
+        "dist": "DARENDE",
+        "address": "İbrahim Paşa Mahallesi, İbrahim Paşa Caddesi, Darende / Malatya",
+        "phone": "0(422)615-11-15",
+        "loc": "38.55665097,37.49130396"
+      }
+    ],
+    "doğanşehi̇r": [
+      {
+        "name": "MERT ECZANESİ",
+        "dist": "DOĞANŞEHİR",
+        "address": "Yeni Mahallesi, Hürriyet Caddesi No:31/C Doğanşehir / Malatya",
+        "phone": "0(551)590-26-05",
+        "loc": "38.09039,37.87816"
+      }
+    ],
     "doğanyol": [],
-    "heki̇mhan": [],
+    "heki̇mhan": [
+      {
+        "name": "GÖKÇE ECZANESİ",
+        "dist": "HEKİMHAN",
+        "address": "Yeni Mahalle, Sadullah Bilgin Caddesi No:41/C Hekimhan / Malatya",
+        "phone": "0(422)713-47-23",
+        "loc": "38.81652,37.93139"
+      }
+    ],
     "kale": [],
-    "kuluncak": [],
+    "kuluncak": [
+      {
+        "name": "FURKAN ECZANESİ",
+        "dist": "KULUNCAK",
+        "address": "İstiklal Mahallesi, Cumhuriyet Meydanı No:16/C Kuluncak / Malatya",
+        "phone": "0(535)678-88-39",
+        "loc": "38.885077,37.670319"
+      }
+    ],
     "pütürge": [
       {
-        "name": "KARACA ECZANESİ",
+        "name": "PÜTÜRGE ECZANESİ",
         "dist": "PÜTÜRGE",
-        "address": "Köylü Mahallesi, Hükümet Caddesi No:78/A Pütürge / Malatya",
-        "phone": "0(422)561-30-26",
-        "loc": "38.197039,38.871148"
+        "address": "Taşbaşı Mahallesi, Hükümet Caddesi No:36, Pütürge (Pötürge) / Malatya",
+        "phone": "0 (422) 561-28-35",
+        "loc": "38.195926,38.868925"
       }
     ],
     "yazihan": [],
@@ -7077,18 +7233,18 @@
     ],
     "dulkadi̇roğlu": [
       {
-        "name": "SÜMEN ECZANESİ",
+        "name": "SIDIKA ECZANESİ",
         "dist": "DULKADİROĞLU",
-        "address": "Pekeller AVM civarı, Şeyhşamil Sağlık Ocağı karşısı, Markasi Hastanesi 1,5 Km kuzeyi Merkez / Kahramanmaraş",
-        "phone": "0(344)353-27-27",
-        "loc": "37.58080302,36.95014692"
+        "address": "Ağız ve Diş Sağlığı Hastanesi karşısı Merkez / Kahramanmaraş",
+        "phone": "0(344)232-11-11",
+        "loc": "37.56707,36.949082"
       },
       {
-        "name": "AYŞEGÜL ECZANESİ",
+        "name": "NECİP FAZIL ECZANESİ",
         "dist": "DULKADİROĞLU",
-        "address": "Trabzon Caddesi No:36 Merkez / Kahramanmaraş",
-        "phone": "0(344)225-77-44",
-        "loc": "37.5782,36.9303"
+        "address": "Necip Fazıl Şehir Hastanesi karşısı Dulkadiroğlu / Kahramanmaraş",
+        "phone": "0(344)251-23-00",
+        "loc": "37.505222,37.002124"
       }
     ],
     "eki̇nözü": [
@@ -7198,7 +7354,15 @@
     ]
   },
   "mardin": {
-    "artuklu": [],
+    "artuklu": [
+      {
+        "name": "AYDOĞAN ECZANESİ",
+        "dist": "ARTUKLU",
+        "address": "Yalım Mahallesi, Blmyb/5 Sokak, Furkan Apt No:4/15 Artuklu / Mardin",
+        "phone": "0(482)503-03-33",
+        "loc": "37.3233310243132,40.7339743183167"
+      }
+    ],
     "dargeçi̇t": [
       {
         "name": "GÜNDÜZ ECZANESİ",
@@ -7443,7 +7607,29 @@
         "loc": "36.854566,28.265766"
       }
     ],
-    "menteşe": [],
+    "menteşe": [
+      {
+        "name": "YERKESİK ECZANESİ",
+        "dist": "MENTEŞE",
+        "address": "Yerkesik Mahallesi, Kabasakal Caddesi, No:33/A Menteşe / Muğla",
+        "phone": "0(252)232-20-01",
+        "loc": "37.138753,28.283985"
+      },
+      {
+        "name": "LEYNE ECZANESİ",
+        "dist": "MENTEŞE",
+        "address": "Karamehmet Mahallesi, Abdi İpekçi Caddesi, No:72/B Menteşe / Muğla",
+        "phone": "0(252)212-39-30",
+        "loc": "37.21995396,28.35054288"
+      },
+      {
+        "name": "BAYIR ECZANESİ",
+        "dist": "MENTEŞE",
+        "address": "Bayır Mahallesi, Barbaros Caddesi, No:27/A Menteşe / Muğla",
+        "phone": "0(252)225-55-91",
+        "loc": "37.26698,28.218378"
+      }
+    ],
     "mi̇las": [
       {
         "name": "KORKMAZ ECZANESİ",
@@ -7546,11 +7732,11 @@
     ],
     "korkut": [
       {
-        "name": "ŞİFA ECZANESİ",
+        "name": "KORKUT ECZANESİ",
         "dist": "KORKUT",
-        "address": "Adnan Menderes Mahallesi, 2.Cadde No:51/J Korkut / Muş",
-        "phone": "0(436)611-67-69",
-        "loc": "38.73823,41.78295"
+        "address": "Kültür Mahallesi, Mehmet Akpolat Caddesi No:3 Korkut / Muş",
+        "phone": "0 (436) 611-60-26",
+        "loc": "38.738828,41.783129"
       }
     ],
     "malazgi̇rt": [
@@ -7563,15 +7749,7 @@
       }
     ],
     "merkez": [],
-    "varto": [
-      {
-        "name": "HAN ECZANESİ",
-        "dist": "VARTO",
-        "address": "Gümgüm Mahallesi, Sağlık Sokak No:5/2A Varto / Muş",
-        "phone": "0(436)502-49-69",
-        "loc": "39.17033,41.456"
-      }
-    ]
+    "varto": []
   },
   "nevşehir": {
     "acigöl": [
@@ -7687,11 +7865,11 @@
     ],
     "ulukişla": [
       {
-        "name": "MENEKŞE ECZANESİ",
+        "name": "SİNEM ECZANESİ",
         "dist": "ULUKIŞLA",
-        "address": "İnönü Caddesi, No:78/A Ulukısla / Niğde",
-        "phone": "0(388)511-22-01",
-        "loc": "37.5466,34.4815"
+        "address": "Kemalpaşa Mahallesi, İsmet İnönü Caddesi No:60/1 Ulukışla / Niğde",
+        "phone": "0 (388) 511-31-31",
+        "loc": "37.546105,34.486105"
       }
     ]
   },
@@ -7706,6 +7884,13 @@
       }
     ],
     "altinordu": [
+      {
+        "name": "ÖMER ECZANESİ",
+        "dist": "ALTINORDU",
+        "address": "Selimiye Mahallesi, Fevzi Çakmak Caddesi No:8/A Altınordu / Ordu",
+        "phone": "0(452)214-66-61",
+        "loc": "40.9844,37.8789"
+      },
       {
         "name": "NUR ECZANESİ",
         "dist": "ALTINORDU",
@@ -7887,11 +8072,27 @@
         "loc": "41.2677,41.136816"
       }
     ],
-    "güneysu": [],
+    "güneysu": [
+      {
+        "name": "PINAR ECZANESİ",
+        "dist": "GÜNEYSU",
+        "address": "Merkez Mahallesi, Adnan Menderes Caddesi No:17/B Güneysu / Rize",
+        "phone": "0(464)344-26-44",
+        "loc": "40.979157,40.612425"
+      }
+    ],
     "hemşi̇n": [],
     "i̇ki̇zdere": [],
     "i̇yi̇dere": [],
-    "kalkandere": [],
+    "kalkandere": [
+      {
+        "name": "ÇİÇEK ECZANESİ",
+        "dist": "KALKANDERE",
+        "address": "Medrese Mahallesi, Rize Caddesi No:42/B Kalkandere / Rize",
+        "phone": "0(464)331-29-67",
+        "loc": "40.9271,40.4429"
+      }
+    ],
     "merkez": [],
     "pazar": [
       {
@@ -8066,11 +8267,11 @@
   "samsun": {
     "alaçam": [
       {
-        "name": "ŞİFA ECZANESİ",
+        "name": "GAMZE ECZANESİ",
         "dist": "ALAÇAM",
-        "address": "Yeni Cami Mahallesi, Lise Caddesi, No:62 41.610950 Alaçam / Samsun",
-        "phone": "0(362)622-07-24",
-        "loc": "41.61089,35.600352"
+        "address": "Yeni Cami Mahallesi, Lise Caddesi, No:64 Alaçam / Samsun",
+        "phone": "0(362)622-26-19",
+        "loc": "41.611041,35.600489"
       }
     ],
     "asarcik": [
@@ -8084,34 +8285,34 @@
     ],
     "atakum": [
       {
-        "name": "ÇAKIRLAR ECZANESİ",
+        "name": "EGE ECZANESİ",
         "dist": "ATAKUM",
-        "address": "Çakırlar Yalı Mahallesi, Atatürk Sokak, No:263/B Atakum / Samsun",
-        "phone": "0(362)457-77-99",
-        "loc": "41.3997417094279,36.1920772287322"
+        "address": "Mimar Sinan Mahallesi, Abdullah Gül Bulvarı No:24/A Atakum / Samsun",
+        "phone": "0(362)999-33-45",
+        "loc": "41.32593,36.28288"
       },
       {
-        "name": "SEZİN ECZANESİ",
+        "name": "SİNEM ECZANESİ",
         "dist": "ATAKUM",
-        "address": "Cumhuriyet Mahallesi, İsmet İnönü Bulvarı No:239 Atakum / Samsun",
-        "phone": "0(362)439-22-55",
-        "loc": "41.3326150082019,36.2673730283424"
+        "address": "Yenimahalle Mahallesi, Atakent Bulvarı No:88 Atakum / Samsun",
+        "phone": "0(362)428-08-55",
+        "loc": "41.3417727259199,36.2437668144703"
       },
       {
-        "name": "SAHİL ECZANESİ",
+        "name": "TAFLAN ECZANESİ",
         "dist": "ATAKUM",
-        "address": "Körfez Mahallesi, 5081 Sokak, No:1/B Atakum / Samsun",
-        "phone": "0(362)446-53-62",
-        "loc": "41.37060831,36.22553965"
+        "address": "Yalı Mahallesi, Atatürk Bulvarı 8. Kısım No:67/A Atakum / Samsun",
+        "phone": "0(362)467-02-68",
+        "loc": "41.42998701,36.15131304"
       }
     ],
     "ayvacik": [
       {
-        "name": "YAŞAM ECZANESİ",
+        "name": "YENİ AYVACIK ECZANESİ",
         "dist": "AYVACIK",
-        "address": "Eyup Sultan Mahallesi, Mustafa Güler Sokak No:6 Ayvacık / Samsun",
-        "phone": "0 (362) 813-20-50",
-        "loc": "41.002525,36.62958"
+        "address": "Eyüp Sultan Mahallesi, Mustafa Güler Sokak, No:6/A Ayvacık / Samsun",
+        "phone": "0(362)813-21-25",
+        "loc": "41.002581,36.629581"
       }
     ],
     "bafra": [
@@ -8125,11 +8326,11 @@
     ],
     "cani̇k": [
       {
-        "name": "GÜNEŞ ECZANESİ",
+        "name": "GÜNEY ECZANESİ",
         "dist": "CANİK",
-        "address": "Karşıyaka Mahallesi, Tekirdağ Sokak No:11 Canik / Samsun",
-        "phone": "0(362)228-40-10",
-        "loc": "41.26777299,36.36069516"
+        "address": "Uludağ Mahallesi, Altınoluk Sokak No:40/2 Canik / Samsun",
+        "phone": "0(362)228-28-00",
+        "loc": "41.26330022,36.36278774"
       }
     ],
     "çarşamba": [
@@ -8228,11 +8429,11 @@
     ],
     "eruh": [
       {
-        "name": "ÇELİK ECZANESİ",
+        "name": "DERMAN ECZANESİ",
         "dist": "ERUH",
-        "address": "Fatih Mahallesi, 5.Sokak No:9 Eruh / Siirt",
-        "phone": "0(534)929-74-16",
-        "loc": "37.747841,42.178678"
+        "address": "Fatih Mahallesi, 105.Sokak No:3/A Eruh / Siirt",
+        "phone": "0(484)311-21-31",
+        "loc": "37.7478,42.1792"
       }
     ],
     "kurtalan": [
@@ -8268,11 +8469,11 @@
   "sinop": {
     "ayancik": [
       {
-        "name": "YÜKSEL ECZANESİ",
+        "name": "GÜVEN ECZANESİ",
         "dist": "AYANCIK",
-        "address": "Yalı Mahallesi, Atatürk Caddesi, No:26/A Ayancık / Sinop",
-        "phone": "0(368)613-16-31",
-        "loc": "41.9435,34.5883"
+        "address": "Yalı Mahallesi, Atatürk Caddesi, No:22/Aayancık / Sinop",
+        "phone": "0(368)613-33-88",
+        "loc": "41.943938,34.5883119"
       }
     ],
     "boyabat": [
@@ -8365,11 +8566,11 @@
     "gölova": [],
     "gürün": [
       {
-        "name": "DERMAN ECZANESİ",
+        "name": "GÜRÜN ECZANESİ",
         "dist": "GÜRÜN",
-        "address": "Kirazlık Mahallesi, Atatürk Bulvarı No:110, Gürün / Sivas",
-        "phone": "0(346)715-10-12",
-        "loc": "38.721668,37.268677"
+        "address": "Pınarönü Mahallesi, Atatürk Bulvarı No:12/A Gürün / Sivas",
+        "phone": "0(346)715-13-01",
+        "loc": "38.721095,37.269842"
       }
     ],
     "hafi̇k": [
@@ -8383,11 +8584,11 @@
     ],
     "i̇mranli": [
       {
-        "name": "TOPRAK ECZANESİ",
+        "name": "KESKİN ECZANESİ",
         "dist": "İMRANLI",
-        "address": "Vali Tuncel Mahallesi, Varinli Caddesi No:2 İmranlı / Sivas",
-        "phone": "0 (346) 861-23-17",
-        "loc": "39.871813,38.112295"
+        "address": "Çarçıbaşı Mahallesi, Cumhuriyet Caddesi No:24/4-B İmranlı / Sivas",
+        "phone": "0 (346) 861-20-21",
+        "loc": "39.8763441,38.1129059"
       }
     ],
     "kangal": [
@@ -8529,18 +8730,18 @@
     ],
     "kapakli": [
       {
-        "name": "BUSE ECZANESİ",
-        "dist": "KAPAKLI",
-        "address": "İsmetpaşa Mahallesi, Bülent Ecevit Caddesi No:12/G Kapaklı / Tekirdağ",
-        "phone": "0(282)717-17-71",
-        "loc": "41.335479,27.984033"
-      },
-      {
         "name": "İLHAN ECZANESİ",
         "dist": "KAPAKLI",
         "address": "İnönü Mahallesi, Pınar Bulvarı A.i. Mandalı İş Merkezi No:41/C-D Kapaklı / Tekirdağ",
         "phone": "0(282)717-08-51",
         "loc": "41.328866,27.975046"
+      },
+      {
+        "name": "BUSE ECZANESİ",
+        "dist": "KAPAKLI",
+        "address": "İsmetpaşa Mahallesi, Bülent Ecevit Caddesi No:12/G Kapaklı / Tekirdağ",
+        "phone": "0(282)717-17-71",
+        "loc": "41.335479,27.984033"
       }
     ],
     "malkara": [
@@ -8866,11 +9067,11 @@
   "tunceli": {
     "çemi̇şgezek": [
       {
-        "name": "ÇEMİŞGEZEK ECZANESİ",
+        "name": "DİLAN BALIK ECZANESİ",
         "dist": "ÇEMİŞGEZEK",
-        "address": "Çukur Mahallesi, Sakarya Caddesi No:8/A Çemişgezek / Tunceli",
-        "phone": "0(505)079-29-76",
-        "loc": "39.06294,38.91083"
+        "address": "Hacı Camii Mahallesi, Park Sokak No:20/C Çemişgezek / Tunceli",
+        "phone": "0(428)611-25-33",
+        "loc": "39.062845,38.911172"
       }
     ],
     "hozat": [],
@@ -8908,7 +9109,15 @@
         "loc": "37.027454,37.981417"
       }
     ],
-    "bozova": [],
+    "bozova": [
+      {
+        "name": "BOZOVA DEVECİ ECZANESİ",
+        "dist": "BOZOVA",
+        "address": "Yeşilova Mahallesi 1024 Sokak No:14Ba",
+        "phone": "0(542)696-96-90",
+        "loc": "37.360685,38.51606"
+      }
+    ],
     "ceylanpinar": [
       {
         "name": "TUNÇ ECZANESİ",
@@ -8940,11 +9149,11 @@
     ],
     "hi̇lvan": [
       {
-        "name": "MURAT ECZANESİ",
+        "name": "HİLVAN ECZANESİ",
         "dist": "HİLVAN",
-        "address": "Bahçelievler Mahallesi, 398 Sokak, No:2 Hilvan / Şanlıurfa",
-        "phone": "0(541)682-43-89",
-        "loc": "37.598693,38.977761"
+        "address": "Bahçelievler Mahallesi Diyarbakır Caddesi, No:171/C-1 Hilvan / Şanlıurfa",
+        "phone": "0(414)681-48-61",
+        "loc": "37.583183,38.958366"
       }
     ],
     "karaköprü": [
@@ -8999,26 +9208,50 @@
     ]
   },
   "uşak": {
-    "banaz": [],
-    "eşme": [],
-    "karahalli": [],
+    "banaz": [
+      {
+        "name": "BANAZ ECZANESİ",
+        "dist": "BANAZ",
+        "address": "Cumhuriyet Mahallesi, Fevzi Çakmak Caddesi, No:6 Banaz / Uşak",
+        "phone": "0(276)315-14-80",
+        "loc": "38.737419,29.755571"
+      }
+    ],
+    "eşme": [
+      {
+        "name": "DENİZ ECZANESİ",
+        "dist": "EŞME",
+        "address": "Şehit Ali Bey Mahallesi, Kemer Caddesi, No:34/B Eşme / Uşak",
+        "phone": "0(276)414-18-42",
+        "loc": "38.400039,28.968494"
+      }
+    ],
+    "karahalli": [
+      {
+        "name": "BARIŞ ECZANESİ",
+        "dist": "KARAHALLI",
+        "address": "Konak Mahallesi, İnönü Caddesi, No:2 Karahallı / Usak",
+        "phone": "0(276)517-17-70",
+        "loc": "38.32083,29.531726"
+      }
+    ],
     "merkez": [],
     "si̇vasli": [
       {
-        "name": "SİVASLI ECZANESİ",
+        "name": "KESKİN ECZANESİ",
         "dist": "SİVASLI",
-        "address": "Akıncılar Mahallesi, Uğur Mumcu Caddesi, 48 A Sivaslı / Uşak",
-        "phone": "0(276)618-10-62",
-        "loc": "38.500012,29.687569"
+        "address": "Atatürk Caddesi Sivaslı / Uşak",
+        "phone": "0(276)618-22-14",
+        "loc": "38.4993915,29.6790537"
       }
     ],
     "ulubey": [
       {
-        "name": "GAMZE ECZANESİ",
+        "name": "BUKET ECZANESİ",
         "dist": "ULUBEY",
-        "address": "Gölbaşı Mahallesi, Atatürk Caddesi, No:2 Ulubey / Uşak",
-        "phone": "0(276)716-10-39",
-        "loc": "38.419691,29.290274"
+        "address": "Aşağı Mahallesi, Arıkan Bedük Caddesi, No:75 Ulubey / Uşak",
+        "phone": "0(276)716-12-12",
+        "loc": "38.417807,29.282501"
       }
     ]
   },
@@ -9053,11 +9286,11 @@
     ],
     "edremi̇t": [
       {
-        "name": "AKIN ECZANESİ",
+        "name": "AYHAN ECZANESİ",
         "dist": "EDREMİT",
-        "address": "Şabaniye Mahallesi İpekyolu Caddesi, Peugeot Sevimli Bayii karşısı BP Elzem Petrol yanı Edremit / Van",
-        "phone": "0(432)502-71-71",
-        "loc": "38.4680700078465,43.347349260329"
+        "address": "Şabaniye Mahallesi, Hasanbey Caddesi No:55 Edremit / Van",
+        "phone": "0(505)636-94-65",
+        "loc": "38.478356,43.380808"
       }
     ],
     "erci̇ş": [],
@@ -9081,32 +9314,32 @@
     ],
     "i̇pekyolu": [
       {
-        "name": "PEKER ECZANESİ",
+        "name": "YENİ DERMAN ECZANESİ",
         "dist": "İPEKYOLU",
-        "address": "Özel Akdamar Hastanesi Karşisi Hatuniye Mah.asmin Sk.no:11",
-        "phone": "0(535)230-06-50",
-        "loc": "38.4917431206511,43.3696851357661"
+        "address": "Hatuniye Mahallesi, Güven Evleri A Blok No:7 İpekyolu / Van",
+        "phone": "0(432)216-14-84",
+        "loc": "38.49225128433,43.3695021449149"
       },
       {
-        "name": "HEKİMOĞLU ECZANESİ",
+        "name": "LOKMAN HEKİM ECZANESİ",
         "dist": "İPEKYOLU",
-        "address": "Şerefiye Mahallesi, M.Fevzi Çakmak Caddesi, Ezberciler İş Merkezi Altı No:4/A İpekyolu / Van",
-        "phone": "0 (432) 212-55-66",
-        "loc": "38.49842536,43.3948133"
+        "address": "Cumhuriyet Mahallesi, Zübeyde Hanım Caddesi No:34/A İpekyolu / Van",
+        "phone": "0(432)503-93-23",
+        "loc": "38.496289,43.389037"
       },
       {
-        "name": "LÜTFİYE HANİM ECZANESİ",
+        "name": "HERDEM ECZANESİ",
         "dist": "İPEKYOLU",
-        "address": "Bahçivan Mah.15 Temmuz Şehitleri Cad.no:36B Özel Lokman Hekim Hastanesi Acil Karşisi",
-        "phone": "0(501)048-96-88",
-        "loc": "38.4971523302532,43.3894012537112"
+        "address": "Maraş Caddesi Artos İş Merkezi yanı İpekyolu / Van",
+        "phone": "0(432)215-43-44",
+        "loc": "38.4984706722742,43.3922372088656"
       },
       {
-        "name": "İSTANBUL ECZANESİ",
+        "name": "KAPLAN ECZANESİ",
         "dist": "İPEKYOLU",
-        "address": "Şerefiye Mahallesi, Urartu 1.Sokak No:13/A İpekyolu / Van",
-        "phone": "0(432)214-41-44",
-        "loc": "38.50294463,43.39948321"
+        "address": "Urartu Sokak, Eski İstanbul Hastanesi karşısı No:4/E İpekyolu / Van",
+        "phone": "0(432)215-75-35",
+        "loc": "38.50281145,43.3996793"
       }
     ],
     "muradi̇ye": [
@@ -9120,11 +9353,11 @@
     ],
     "özalp": [
       {
-        "name": "ATASEVER ECZANESİ",
+        "name": "ÇAĞATAY ECZANESİ",
         "dist": "ÖZALP",
-        "address": "Cumhuriyet Mahallesi, Atatürk Caddesi No:50/C Edremit / Van",
-        "phone": "0(432)712-21-13",
-        "loc": "38.65716,43.98991"
+        "address": "Mahmudiye Mahallesi, Sosyal Konutlar Küme Evleri No:76/3 Özalp / Van",
+        "phone": "0(432)712-23-52",
+        "loc": "38.658413,43.974662"
       }
     ],
     "saray": [
@@ -9597,20 +9830,20 @@
   "batman": {
     "beşi̇ri̇": [
       {
-        "name": "ŞİFA ECZANESİ",
+        "name": "KURHAN ECZANESİ",
         "dist": "BEŞİRİ",
-        "address": "Bağdu Mahallesi, Yaşar Kemal Bulvarı No:11/A Beşiri / Batman",
-        "phone": "0(531)839-48-38",
-        "loc": "37.922366,41.29001"
+        "address": "Bağdu Mahallesi, Abdullah Gül Caddesi No:6/D Beşiri / Batman",
+        "phone": "0 (488) 311-22-21",
+        "loc": "37.919327,41.28672"
       }
     ],
     "gercüş": [
       {
-        "name": "VEFA ECZANESİ",
+        "name": "DERMAN ECZANESİ",
         "dist": "GERCÜŞ",
-        "address": "Bağlarbaşı Mahallesi, M.Nuri Kay Caddesi, No:21 Gercüş / Batman",
-        "phone": "0(488)341-25-55",
-        "loc": "37.56646404,41.38576704"
+        "address": "Bağlarbaşı Mahallesi, M.Nuri Kay Caddesi, No:38 Gercüş / Batman",
+        "phone": "0(488)341-32-22",
+        "loc": "37.56666402,41.38518996"
       }
     ],
     "hasankeyf": [],
@@ -9674,7 +9907,15 @@
         "loc": "37.329403,42.189598"
       }
     ],
-    "güçlükonak": [],
+    "güçlükonak": [
+      {
+        "name": "KONAK ECZANESİ",
+        "dist": "GÜÇLÜKONAK",
+        "address": "Yeni Mahallesi, Vali Atilla Koç Cadde No:7/C Güçlükonak / Şırnak",
+        "phone": "0(486)681-30-08",
+        "loc": "37.471274,41.911169"
+      }
+    ],
     "i̇di̇l": [
       {
         "name": "İDİL ECZANESİ",
@@ -9718,18 +9959,18 @@
     "merkez": [],
     "ulus": [
       {
-        "name": "TÜMER ECZANESİ",
+        "name": "UMUT ECZANESİ",
         "dist": "ULUS",
-        "address": "Ahmet Özsoy 1 Sokak, No:1-A Abdipaşa / Ulus",
-        "phone": "0(378)426-50-03",
-        "loc": "41.5166,32.559831"
+        "address": "Uğur Mumcu Sokak No:6/A Ulus / Bartın",
+        "phone": "0(378)416-10-66",
+        "loc": "41.583595,32.640401"
       },
       {
-        "name": "ARİF ECZANESİ",
+        "name": "SONER ECZANESİ",
         "dist": "ULUS",
-        "address": "Hürriyet Caddesi, No:18/A Ulus / Bartın",
-        "phone": "0(378)416-21-06",
-        "loc": "41.584569,32.641532"
+        "address": "Abdipaşa Beldesi Yeşilpazar Mahallesi, Hürriyet Caddesi, No:73/C Abdipaşa / Ulus",
+        "phone": "0(378)426-42-42",
+        "loc": "41.516565,32.559866"
       }
     ]
   },
@@ -9746,11 +9987,11 @@
     ],
     "göle": [
       {
-        "name": "EMEK ECZANESİ",
+        "name": "YENİ GÖLE ECZANESİ",
         "dist": "GÖLE",
-        "address": "Kazım Karabekir Mahallesi, Kars Caddesi No:10 Göle / Ardahan",
-        "phone": "0(478)411-30-19",
-        "loc": "40.7935,42.6106"
+        "address": "Oltu Caddesi, No:36 Göle / Ardahan",
+        "phone": "0(478)411-20-37",
+        "loc": "40.793023,42.607704"
       }
     ],
     "hanak": [],
@@ -9887,11 +10128,11 @@
     "hasanbeyli̇": [],
     "kadi̇rli̇": [
       {
-        "name": "KARACALAR ECZANESİ",
+        "name": "PAŞAOĞLU ECZANESİ",
         "dist": "KADİRLİ",
-        "address": "Şehit Mehmet Delikuş Mahallesi, Dr.Devlet Bahçeli Bulvarı No:5 Kadirli / Osmaniye",
-        "phone": "0(328)717-06-48",
-        "loc": "37.366984,36.096599"
+        "address": "Şehit Orhan Gök Mahallesi, 931 Sokak, No:4/J Kadirli / Osmaniye",
+        "phone": "0(531)399-02-50",
+        "loc": "37.346008,36.097228"
       }
     ],
     "merkez": [],
@@ -9909,20 +10150,20 @@
   "düzce": {
     "akçakoca": [
       {
-        "name": "AKÇAKOCA ECZANESİ",
+        "name": "BÜYÜK ECZANE",
         "dist": "AKÇAKOCA",
-        "address": "Cumhuriyet Mahallesi, Park Caddesi, No:23/6 Akçakoca / Düzce",
-        "phone": "0(380)611-64-33",
-        "loc": "41.086636,31.115938"
+        "address": "Yalı Mahallesi, Osmaniye Caddesi, Atik Sokak No:2/B Akçakoca / Düzce",
+        "phone": "0(380)611-35-23",
+        "loc": "41.087254,31.125737"
       }
     ],
     "cumayeri̇": [
       {
-        "name": "SERKAN ECZANESİ",
+        "name": "NUR ECZANESİ",
         "dist": "CUMAYERİ",
-        "address": "Orta Mahallesi, Atatürk Bulvarı No:4/A Cumayeri / Düzce",
-        "phone": "0(380)735-50-00",
-        "loc": "40.87333701,30.95035308"
+        "address": "Sağlık Ocağı yanı Cumayeri / Düzce",
+        "phone": "0 (380) 735-34-51",
+        "loc": "40.870348,30.951913"
       }
     ],
     "çi̇li̇mli̇": [
@@ -9936,11 +10177,11 @@
     ],
     "gölyaka": [
       {
-        "name": "COŞKUN ECZANESİ",
+        "name": "GÖLYAKA ECZANESİ",
         "dist": "GÖLYAKA",
-        "address": "Kültür Mahallesi, Cumhuriyet Caddesi No:31/A Gölyaka / Düzce",
-        "phone": "0(537)943-61-81",
-        "loc": "40.7767,30.9965"
+        "address": "Yeni Mahalle, Hastane Sokak No:6/a Gölyaka / Düzce",
+        "phone": "0(380)711-43-63",
+        "loc": "40.779726,30.994381"
       }
     ],
     "gümüşova": [
